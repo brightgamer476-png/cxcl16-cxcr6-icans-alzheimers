@@ -1,0 +1,184 @@
+{
+  "n_bootstrap_requested": 50,
+  "n_bootstrap_converged": 48,
+  "n_lopo_signature_runs": 5,
+  "icans_onset_patients": [
+    "ICANS1",
+    "ICANS2",
+    "ICANS3",
+    "ICANS4",
+    "ICANS5"
+  ],
+  "all_patients": [
+    "ICANS1",
+    "ICANS2",
+    "ICANS3",
+    "ICANS4",
+    "ICANS5",
+    "IIH1",
+    "IIH2",
+    "IIH3",
+    "IIH4"
+  ],
+  "full_cohort_cxcr6_fdr_genes": 48,
+  "signature_genes": [
+    "ADAM19",
+    "CCR2",
+    "CD40LG",
+    "CKLF",
+    "GPRIN3",
+    "SNX9",
+    "GZMA",
+    "ICOS"
+  ],
+  "gene_stability": [
+    {
+      "gene": "ICOS",
+      "signature": "activation",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 2,
+      "lopo_retention_rate": 0.4,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 19,
+      "bootstrap_selection_frequency": 0.3958333333333333,
+      "bootstrap_log2FC_mean": 0.5129576243038142,
+      "bootstrap_log2FC_ci_low": 0.2840198901623764,
+      "bootstrap_log2FC_ci_high": 0.6938285211373554,
+      "bootstrap_frac_same_sign": 1.0
+    },
+    {
+      "gene": "GZMA",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 2,
+      "lopo_retention_rate": 0.4,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 28,
+      "bootstrap_selection_frequency": 0.5833333333333334,
+      "bootstrap_log2FC_mean": 0.37379033789089994,
+      "bootstrap_log2FC_ci_low": 0.26562716191610053,
+      "bootstrap_log2FC_ci_high": 0.4755504836801535,
+      "bootstrap_frac_same_sign": 1.0
+    },
+    {
+      "gene": "ADAM19",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 2,
+      "lopo_retention_rate": 0.4,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 23,
+      "bootstrap_selection_frequency": 0.4791666666666667,
+      "bootstrap_log2FC_mean": 0.7222090251048406,
+      "bootstrap_log2FC_ci_low": 0.5433793431276143,
+      "bootstrap_log2FC_ci_high": 0.9303894244605132,
+      "bootstrap_frac_same_sign": 1.0
+    },
+    {
+      "gene": "SNX9",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 1,
+      "lopo_retention_rate": 0.2,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 23,
+      "bootstrap_selection_frequency": 0.4791666666666667,
+      "bootstrap_log2FC_mean": 1.071654800157734,
+      "bootstrap_log2FC_ci_low": 0.7456885690854291,
+      "bootstrap_log2FC_ci_high": 1.3871131422307172,
+      "bootstrap_frac_same_sign": 1.0
+    },
+    {
+      "gene": "CKLF",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 2,
+      "lopo_retention_rate": 0.4,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 21,
+      "bootstrap_selection_frequency": 0.4375,
+      "bootstrap_log2FC_mean": 0.4187412697622552,
+      "bootstrap_log2FC_ci_low": 0.24761251288756797,
+      "bootstrap_log2FC_ci_high": 0.6548945937281198,
+      "bootstrap_frac_same_sign": 1.0
+    },
+    {
+      "gene": "CCR2",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 2,
+      "lopo_retention_rate": 0.4,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 19,
+      "bootstrap_selection_frequency": 0.3958333333333333,
+      "bootstrap_log2FC_mean": 0.5930296571816016,
+      "bootstrap_log2FC_ci_low": 0.13016753233788614,
+      "bootstrap_log2FC_ci_high": 0.9977207293857845,
+      "bootstrap_frac_same_sign": 0.9791666666666666
+    },
+    {
+      "gene": "GPRIN3",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 1,
+      "lopo_retention_rate": 0.2,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 19,
+      "bootstrap_selection_frequency": 0.3958333333333333,
+      "bootstrap_log2FC_mean": 0.3817772644428228,
+      "bootstrap_log2FC_ci_low": 0.32874647850474353,
+      "bootstrap_log2FC_ci_high": 0.4686014184533777,
+      "bootstrap_frac_same_sign": 1.0
+    },
+    {
+      "gene": "CD40LG",
+      "signature": "core",
+      "in_full_cohort_fdr_set": true,
+      "lopo_runs": 5,
+      "lopo_retained": 3,
+      "lopo_retention_rate": 0.6,
+      "bootstrap_runs": 48,
+      "bootstrap_retained": 17,
+      "bootstrap_selection_frequency": 0.3541666666666667,
+      "bootstrap_log2FC_mean": 0.5247537531619905,
+      "bootstrap_log2FC_ci_low": 0.27518074458554515,
+      "bootstrap_log2FC_ci_high": 0.8716207008564627,
+      "bootstrap_frac_same_sign": 1.0
+    }
+  ],
+  "disease_de_lopo_mean": [
+    {
+      "shared_label": "CD4 TEM",
+      "top100_retained_frac": 0.8400000000000001,
+      "spearman_log2fc_vs_full": 0.9883484701665757,
+      "jaccard_sig": 0.7434948325098502
+    },
+    {
+      "shared_label": "CD8 TEM",
+      "top100_retained_frac": 0.8544444444444443,
+      "spearman_log2fc_vs_full": 0.9891825771950816,
+      "jaccard_sig": 0.7227120091843591
+    },
+    {
+      "shared_label": "Treg",
+      "top100_retained_frac": 0.8677777777777778,
+      "spearman_log2fc_vs_full": 0.9665553094983991,
+      "jaccard_sig": 0.6996206598002633
+    },
+    {
+      "shared_label": "classical monocyte",
+      "top100_retained_frac": 0.7944444444444445,
+      "spearman_log2fc_vs_full": 0.9599561897892104,
+      "jaccard_sig": 0.5150578249733808
+    }
+  ],
+  "interpretation": "retention_rate is the fraction of leave-one-patient-out refits in which the gene stays FDR-significant; bootstrap_selection_frequency is the same over patient resamples. Values well below 1 mean the gene depends on particular donors.",
+  "seed": 42
+}

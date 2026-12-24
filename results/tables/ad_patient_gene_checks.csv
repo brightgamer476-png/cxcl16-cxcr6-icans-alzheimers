@@ -1,0 +1,7 @@
+gene,shared_label,n_case,n_control,mean_case,mean_control,delta,pvalue,test
+CXCR6,CD8 TEM,14,45,0.41364153409094045,0.33829167941440297,0.07534985467653749,0.1415788633552439,patient-level Mann-Whitney on mean log-normalised expression
+CXCR6,Treg,14,44,0.21379050011987674,0.16005709306405497,0.053733407055821775,0.35373124183305826,patient-level Mann-Whitney on mean log-normalised expression
+FOXP3,Treg,14,44,0.8690262534932921,0.9440196663441746,-0.07499341285088246,0.7367502413884832,patient-level Mann-Whitney on mean log-normalised expression
+IL32,Treg,14,44,3.522000552950513,3.379641183117565,0.14235936983294817,0.2269092830906696,patient-level Mann-Whitney on mean log-normalised expression
+APOC1,classical monocyte,14,45,0.37829614624986746,0.5265006123758672,-0.14820446612599975,0.1813854090488506,patient-level Mann-Whitney on mean log-normalised expression
+CXCL16,classical monocyte,14,45,0.8372530321343775,0.8865870664895027,-0.04933403435512518,0.7149195503736357,patient-level Mann-Whitney on mean log-normalised expression

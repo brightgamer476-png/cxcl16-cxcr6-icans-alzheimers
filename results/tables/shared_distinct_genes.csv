@@ -1,0 +1,14 @@
+shared_label,category,n
+CD4 T,neither,4523
+CD4 TEM,AD-only,1
+CD4 TEM,ICANS-only,1116
+CD4 TEM,neither,3987
+CD8 TEM,ICANS-only,1355
+CD8 TEM,neither,4028
+NK,neither,5013
+Treg,ICANS-only,368
+Treg,neither,6110
+classical monocyte,ICANS-only,93
+classical monocyte,neither,6918
+dendritic cell,ICANS-only,380
+dendritic cell,neither,7643

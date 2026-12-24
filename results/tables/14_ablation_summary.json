@@ -1,0 +1,395 @@
+{
+  "step_2_3_ablation": {
+    "resource_full_interactions": 4620,
+    "resource_ablated_interactions": 4619,
+    "network_strength": [
+      {
+        "condition_tag": "ICANS",
+        "condition": "ICANS",
+        "mode": "full",
+        "n_pairs": 1351,
+        "n_strong_pairs_mag_lt_0.05": 333,
+        "median_magnitude_rank": 0.4296237988663474,
+        "mean_neg_log10_magnitude": 0.828389753390946,
+        "n_specific_pairs_lt_0.05": 386
+      },
+      {
+        "condition_tag": "ICANS",
+        "condition": "ICANS",
+        "mode": "no_CXCL16_CXCR6",
+        "n_pairs": 1343,
+        "n_strong_pairs_mag_lt_0.05": 332,
+        "median_magnitude_rank": 0.43370874731132897,
+        "mean_neg_log10_magnitude": 0.8289710791269058,
+        "n_specific_pairs_lt_0.05": 382
+      },
+      {
+        "condition_tag": "IIH",
+        "condition": "IIH",
+        "mode": "full",
+        "n_pairs": 917,
+        "n_strong_pairs_mag_lt_0.05": 209,
+        "median_magnitude_rank": 0.31290249335733394,
+        "mean_neg_log10_magnitude": 0.812122618710673,
+        "n_specific_pairs_lt_0.05": 261
+      },
+      {
+        "condition_tag": "IIH",
+        "condition": "IIH",
+        "mode": "no_CXCL16_CXCR6",
+        "n_pairs": 915,
+        "n_strong_pairs_mag_lt_0.05": 209,
+        "median_magnitude_rank": 0.3130441998005335,
+        "mean_neg_log10_magnitude": 0.8118454228694327,
+        "n_specific_pairs_lt_0.05": 259
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "condition": "MCI/AD",
+        "mode": "full",
+        "n_pairs": 1578,
+        "n_strong_pairs_mag_lt_0.05": 380,
+        "median_magnitude_rank": 0.3896119463777765,
+        "mean_neg_log10_magnitude": 0.8022522475395097,
+        "n_specific_pairs_lt_0.05": 545
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "condition": "MCI/AD",
+        "mode": "no_CXCL16_CXCR6",
+        "n_pairs": 1574,
+        "n_strong_pairs_mag_lt_0.05": 380,
+        "median_magnitude_rank": 0.38950252704674726,
+        "mean_neg_log10_magnitude": 0.8026118662490145,
+        "n_specific_pairs_lt_0.05": 543
+      },
+      {
+        "condition_tag": "Healthy",
+        "condition": "Healthy",
+        "mode": "full",
+        "n_pairs": 1666,
+        "n_strong_pairs_mag_lt_0.05": 372,
+        "median_magnitude_rank": 0.4018500836822585,
+        "mean_neg_log10_magnitude": 0.7420239515895376,
+        "n_specific_pairs_lt_0.05": 578
+      },
+      {
+        "condition_tag": "Healthy",
+        "condition": "Healthy",
+        "mode": "no_CXCL16_CXCR6",
+        "n_pairs": 1662,
+        "n_strong_pairs_mag_lt_0.05": 372,
+        "median_magnitude_rank": 0.40272754597596616,
+        "mean_neg_log10_magnitude": 0.7424280296746929,
+        "n_specific_pairs_lt_0.05": 575
+      }
+    ],
+    "disease_contrast": [
+      {
+        "comparison": "ICANS vs IIH",
+        "mode": "full",
+        "disease_strong_pairs": 333,
+        "control_strong_pairs": 209,
+        "difference": 124,
+        "disease_mean_neg_log10_magnitude": 0.828389753390946,
+        "control_mean_neg_log10_magnitude": 0.812122618710673
+      },
+      {
+        "comparison": "ICANS vs IIH",
+        "mode": "no_CXCL16_CXCR6",
+        "disease_strong_pairs": 332,
+        "control_strong_pairs": 209,
+        "difference": 123,
+        "disease_mean_neg_log10_magnitude": 0.8289710791269058,
+        "control_mean_neg_log10_magnitude": 0.8118454228694327
+      },
+      {
+        "comparison": "MCI_AD vs Healthy",
+        "mode": "full",
+        "disease_strong_pairs": 380,
+        "control_strong_pairs": 372,
+        "difference": 8,
+        "disease_mean_neg_log10_magnitude": 0.8022522475395097,
+        "control_mean_neg_log10_magnitude": 0.7420239515895376
+      },
+      {
+        "comparison": "MCI_AD vs Healthy",
+        "mode": "no_CXCL16_CXCR6",
+        "disease_strong_pairs": 380,
+        "control_strong_pairs": 372,
+        "difference": 8,
+        "disease_mean_neg_log10_magnitude": 0.8026118662490145,
+        "control_mean_neg_log10_magnitude": 0.7424280296746929
+      }
+    ],
+    "verdict": "ICANS vs IIH: 124 more strong myeloid->T pairs in disease with the full resource, 123 after dropping CXCL16-CXCR6 (99% retained); MCI_AD vs Healthy: 8 more strong myeloid->T pairs in disease with the full resource, 8 after dropping CXCL16-CXCR6 (100% retained). The disease difference does not rest on CXCL16-CXCR6 alone.",
+    "note": "myeloid -> T-cell pairs only; 'strong' means LIANA magnitude_rank < 0.05"
+  },
+  "step_2_5_1_robustness": {
+    "sizes_per_label": [
+      200,
+      400
+    ],
+    "seeds": [
+      42,
+      7,
+      2024
+    ],
+    "top_n_compared": 50,
+    "mean_jaccard_top50_by_condition": {
+      "Healthy": 0.9188892252155293,
+      "ICANS": 0.9002726832915512,
+      "IIH": 0.9741075917546507,
+      "MCI_AD": 0.9177552007740687
+    },
+    "cxcl16_cxcr6_detection_rate_by_condition": {
+      "Healthy": 1.0,
+      "ICANS": 1.0,
+      "IIH": 1.0,
+      "MCI_AD": 1.0
+    },
+    "runs": [
+      {
+        "condition_tag": "ICANS",
+        "n_per_label": 200,
+        "seed": 42,
+        "n_pairs_total": 5096,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.03640019067438768,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "Treg"
+      },
+      {
+        "condition_tag": "ICANS",
+        "n_per_label": 200,
+        "seed": 7,
+        "n_pairs_total": 4908,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.053465249485101896,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "Treg"
+      },
+      {
+        "condition_tag": "ICANS",
+        "n_per_label": 200,
+        "seed": 2024,
+        "n_pairs_total": 4957,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.03755696515871833,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "Treg"
+      },
+      {
+        "condition_tag": "ICANS",
+        "n_per_label": 400,
+        "seed": 42,
+        "n_pairs_total": 4960,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.0370993666687282,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "Treg"
+      },
+      {
+        "condition_tag": "ICANS",
+        "n_per_label": 400,
+        "seed": 7,
+        "n_pairs_total": 4919,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.04805690523697792,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "Treg"
+      },
+      {
+        "condition_tag": "ICANS",
+        "n_per_label": 400,
+        "seed": 2024,
+        "n_pairs_total": 4904,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.03339736375888538,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "Treg"
+      },
+      {
+        "condition_tag": "IIH",
+        "n_per_label": 200,
+        "seed": 42,
+        "n_pairs_total": 5848,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.08777351973702195,
+        "cxcl16_cxcr6_best_source": "classical monocyte",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "IIH",
+        "n_per_label": 200,
+        "seed": 7,
+        "n_pairs_total": 5818,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.09443383133108199,
+        "cxcl16_cxcr6_best_source": "classical monocyte",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "IIH",
+        "n_per_label": 200,
+        "seed": 2024,
+        "n_pairs_total": 5808,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.08362179826806394,
+        "cxcl16_cxcr6_best_source": "classical monocyte",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "IIH",
+        "n_per_label": 400,
+        "seed": 42,
+        "n_pairs_total": 5806,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.0964240139030723,
+        "cxcl16_cxcr6_best_source": "classical monocyte",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "IIH",
+        "n_per_label": 400,
+        "seed": 7,
+        "n_pairs_total": 5834,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.09690789334903238,
+        "cxcl16_cxcr6_best_source": "classical monocyte",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "IIH",
+        "n_per_label": 400,
+        "seed": 2024,
+        "n_pairs_total": 5769,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.0951309703991331,
+        "cxcl16_cxcr6_best_source": "classical monocyte",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "n_per_label": 200,
+        "seed": 42,
+        "n_pairs_total": 9854,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.06267770435997022,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "n_per_label": 200,
+        "seed": 7,
+        "n_pairs_total": 10248,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.057969814982761464,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "n_per_label": 200,
+        "seed": 2024,
+        "n_pairs_total": 9985,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.08424675265970073,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "n_per_label": 400,
+        "seed": 42,
+        "n_pairs_total": 9748,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.058247669502493674,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "n_per_label": 400,
+        "seed": 7,
+        "n_pairs_total": 9762,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.06597460973698686,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "MCI_AD",
+        "n_per_label": 400,
+        "seed": 2024,
+        "n_pairs_total": 9721,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.07712231795284441,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "Healthy",
+        "n_per_label": 200,
+        "seed": 42,
+        "n_pairs_total": 9704,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.1468770407648503,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "Healthy",
+        "n_per_label": 200,
+        "seed": 7,
+        "n_pairs_total": 9724,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.08015332554251954,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "Healthy",
+        "n_per_label": 200,
+        "seed": 2024,
+        "n_pairs_total": 9391,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.12688949527706073,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "Healthy",
+        "n_per_label": 400,
+        "seed": 42,
+        "n_pairs_total": 9606,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.10883657171928583,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "Healthy",
+        "n_per_label": 400,
+        "seed": 7,
+        "n_pairs_total": 9378,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.12800293053358608,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      },
+      {
+        "condition_tag": "Healthy",
+        "n_per_label": 400,
+        "seed": 2024,
+        "n_pairs_total": 9345,
+        "cxcl16_cxcr6_detected": true,
+        "cxcl16_cxcr6_best_magnitude_rank": 0.1135905333528156,
+        "cxcl16_cxcr6_best_source": "dendritic cell",
+        "cxcl16_cxcr6_best_target": "CD8 TEM"
+      }
+    ]
+  },
+  "seed": 42
+}

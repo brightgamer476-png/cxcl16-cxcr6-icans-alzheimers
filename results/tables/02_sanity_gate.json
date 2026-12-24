@@ -1,0 +1,80 @@
+{
+  "AD": {
+    "cxcl16_top3": [
+      {
+        "shared_label": "dendritic cell",
+        "mean_expr": 1.63427734375,
+        "pct_pos": 0.8534020401724682
+      },
+      {
+        "shared_label": "classical monocyte",
+        "mean_expr": 0.8814619183540344,
+        "pct_pos": 0.5217545100813583
+      },
+      {
+        "shared_label": "B/plasma",
+        "mean_expr": 0.0879448875784874,
+        "pct_pos": 0.0779816513761468
+      }
+    ],
+    "cxcr6_top3": [
+      {
+        "shared_label": "other",
+        "mean_expr": 0.585537850856781,
+        "pct_pos": 0.37341772151898733
+      },
+      {
+        "shared_label": "CD8 TEM",
+        "mean_expr": 0.32834213972091675,
+        "pct_pos": 0.2045032998317733
+      },
+      {
+        "shared_label": "NK",
+        "mean_expr": 0.21464668214321136,
+        "pct_pos": 0.14354697102721686
+      }
+    ],
+    "cxcl16_myeloid_restricted": true,
+    "cxcr6_tcell": true,
+    "pass": true
+  },
+  "ICANS": {
+    "cxcl16_top3": [
+      {
+        "shared_label": "dendritic cell",
+        "mean_expr": 0.9635385274887085,
+        "pct_pos": 0.6813559322033899
+      },
+      {
+        "shared_label": "classical monocyte",
+        "mean_expr": 0.6860119700431824,
+        "pct_pos": 0.3550561797752809
+      },
+      {
+        "shared_label": "B/plasma",
+        "mean_expr": 0.2636287212371826,
+        "pct_pos": 0.16666666666666666
+      }
+    ],
+    "cxcr6_top3": [
+      {
+        "shared_label": "Treg",
+        "mean_expr": 1.3095859289169312,
+        "pct_pos": 0.6826014452473597
+      },
+      {
+        "shared_label": "CD8 TEM",
+        "mean_expr": 0.8888475894927979,
+        "pct_pos": 0.45454545454545453
+      },
+      {
+        "shared_label": "CD4 TEM",
+        "mean_expr": 0.35864678025245667,
+        "pct_pos": 0.18535645472061657
+      }
+    ],
+    "cxcl16_myeloid_restricted": true,
+    "cxcr6_tcell": true,
+    "pass": true
+  }
+}

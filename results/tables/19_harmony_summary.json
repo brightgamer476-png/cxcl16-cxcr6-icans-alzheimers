@@ -1,0 +1,19 @@
+{
+  "purpose": "visualisation only; Decision 2 forbids testing disease on a merged embedding",
+  "n_cells": 28661,
+  "cells_per_dataset": {
+    "AD": 20000,
+    "ICANS": 8661
+  },
+  "n_shared_genes": 19443,
+  "n_hvg": 2000,
+  "n_pcs": 30,
+  "harmony_iterations": 4,
+  "cross_dataset_neighbour_fraction": {
+    "before_harmony": 0.088470395310701,
+    "after_harmony": 0.32616621890373676
+  },
+  "interpretation": "the fraction rising towards 0.5 after Harmony means the two deposits overlap in the embedding; that is batch removal, not evidence that the diseases are alike",
+  "warning": "ICANS and AD differ by hospital, protocol, year and sequencer, so disease and batch are perfectly confounded. Harmony removes that difference by design and can remove real disease signal with it. No statistic in this project is computed on these coordinates.",
+  "seed": 42
+}

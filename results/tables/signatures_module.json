@@ -1,0 +1,17 @@
+{
+  "core": [
+    "ITGAE",
+    "RGS1",
+    "ITGA1",
+    "CCR5",
+    "CXCR3",
+    "ZNF683"
+  ],
+  "activation": [
+    "CD69"
+  ],
+  "n_core": 6,
+  "n_activation": 1,
+  "excluded_n": 1478,
+  "definition": "continuous CXCR6 module score, patient median split"
+}

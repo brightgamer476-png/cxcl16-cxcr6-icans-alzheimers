@@ -1,0 +1,353 @@
+{
+  "primary_method": "decoupler AUCell",
+  "core": {
+    "CD8 T": {
+      "n_case": 12,
+      "n_control": 32,
+      "mean_case": 0.02556400791770402,
+      "mean_control": 0.03134048697686152,
+      "delta": -0.005776479059157503,
+      "pvalue": 0.6045276684526777,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD8 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.13754063348859916,
+      "mean_control": 0.13457777869152124,
+      "delta": 0.0029628547970779184,
+      "pvalue": 0.5868329544228862,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 T": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.08818978597484743,
+      "mean_control": 0.08721275101853916,
+      "delta": 0.0009770349563082703,
+      "pvalue": 0.6884997410966343,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.10386280023432325,
+      "mean_control": 0.0977877697057513,
+      "delta": 0.006075030528571945,
+      "pvalue": 0.3777973038700415,
+      "test": "patient-level Mann-Whitney"
+    },
+    "null_cd8_tem": {
+      "observed_delta": 0.003052395090997251,
+      "null_mean": 9.811778270423362e-05,
+      "p_empirical": 0.15,
+      "n_null": 100,
+      "method": "rank-based AUCell, ranks computed once",
+      "decoupler_observed_delta": 0.0029628547970779184
+    }
+  },
+  "core_mean_sensitivity": {
+    "CD8 T": {
+      "n_case": 12,
+      "n_control": 32,
+      "mean_case": 0.15637607872486115,
+      "mean_control": 0.20098133385181427,
+      "delta": -0.044605255126953125,
+      "pvalue": 0.2304997593164444,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD8 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.5569111108779907,
+      "mean_control": 0.5367175340652466,
+      "delta": 0.02019357681274414,
+      "pvalue": 0.2890826463699341,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 T": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.39077576994895935,
+      "mean_control": 0.3888007402420044,
+      "delta": 0.001975029706954956,
+      "pvalue": 0.7016645669937134,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.45433393120765686,
+      "mean_control": 0.43810099363327026,
+      "delta": 0.016232937574386597,
+      "pvalue": 0.5270482897758484,
+      "test": "patient-level Mann-Whitney"
+    },
+    "null_cd8_tem": {
+      "note": "Mean-score null was not rerun; AUCell is the primary score."
+    }
+  },
+  "activation": {
+    "CD8 T": {
+      "n_case": 12,
+      "n_control": 32,
+      "mean_case": 0.04479442782283111,
+      "mean_control": 0.06256725544916436,
+      "delta": -0.017772827626333254,
+      "pvalue": 0.8424302794175005,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD8 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.03882938709058943,
+      "mean_control": 0.04239225963061124,
+      "delta": -0.0035628725400218067,
+      "pvalue": 0.6115961630413128,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 T": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.059407672480170766,
+      "mean_control": 0.06733402919843626,
+      "delta": -0.007926356718265491,
+      "pvalue": 0.4815648470998338,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.05386077002859232,
+      "mean_control": 0.05537815928804341,
+      "delta": -0.0015173892594510935,
+      "pvalue": 0.8099154422221635,
+      "test": "patient-level Mann-Whitney"
+    },
+    "null_cd8_tem": {
+      "observed_delta": -0.0036544919103816825,
+      "null_mean": 6.579568847654253e-05,
+      "p_empirical": 0.49,
+      "n_null": 100,
+      "method": "rank-based AUCell, ranks computed once",
+      "decoupler_observed_delta": -0.0035628725400218067
+    }
+  },
+  "activation_mean_sensitivity": {
+    "CD8 T": {
+      "n_case": 12,
+      "n_control": 32,
+      "mean_case": 0.16094617545604706,
+      "mean_control": 0.210210919380188,
+      "delta": -0.04926474392414093,
+      "pvalue": 0.9540855884552002,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD8 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.18806961178779602,
+      "mean_control": 0.1971319615840912,
+      "delta": -0.009062349796295166,
+      "pvalue": 0.7824175357818604,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 T": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.22881457209587097,
+      "mean_control": 0.2510793209075928,
+      "delta": -0.022264748811721802,
+      "pvalue": 0.2890826463699341,
+      "test": "patient-level Mann-Whitney"
+    },
+    "CD4 TEM": {
+      "n_case": 14,
+      "n_control": 45,
+      "mean_case": 0.214760422706604,
+      "mean_control": 0.2250375598669052,
+      "delta": -0.010277137160301208,
+      "pvalue": 0.6495811939239502,
+      "test": "patient-level Mann-Whitney"
+    },
+    "null_cd8_tem": {
+      "note": "Mean-score null was not rerun; AUCell is the primary score."
+    }
+  },
+  "module_signature": {
+    "core": {
+      "CD8 T": {
+        "n_case": 12,
+        "n_control": 32,
+        "mean_case": 0.04568764900986553,
+        "mean_control": 0.049113260460066886,
+        "delta": -0.0034256114502013574,
+        "pvalue": 0.5007476032406262,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD8 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.07902463864865268,
+        "mean_control": 0.0858084137005067,
+        "delta": -0.006783775051854013,
+        "pvalue": 0.34957480612329817,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 T": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.04725768592120777,
+        "mean_control": 0.05096742213504241,
+        "delta": -0.0037097362138346426,
+        "pvalue": 0.4175423194832435,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.0539934494947488,
+        "mean_control": 0.05339173662820596,
+        "delta": 0.0006017128665428417,
+        "pvalue": 0.5746280705895831,
+        "test": "patient-level Mann-Whitney"
+      },
+      "null_cd8_tem": {
+        "observed_delta": -0.006744666073848646,
+        "null_mean": -0.0002696387840212612,
+        "p_empirical": 0.07,
+        "n_null": 100,
+        "method": "rank-based AUCell, ranks computed once",
+        "decoupler_observed_delta": -0.006783775051854013
+      }
+    },
+    "core_mean_sensitivity": {
+      "CD8 T": {
+        "n_case": 12,
+        "n_control": 32,
+        "mean_case": 0.19184942543506622,
+        "mean_control": 0.19342920184135437,
+        "delta": -0.001579776406288147,
+        "pvalue": 0.5798569321632385,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD8 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.3243407607078552,
+        "mean_control": 0.34226199984550476,
+        "delta": -0.017921239137649536,
+        "pvalue": 0.3315238058567047,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 T": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.20353253185749054,
+        "mean_control": 0.21806597709655762,
+        "delta": -0.014533445239067078,
+        "pvalue": 0.24319392442703247,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.2241140455007553,
+        "mean_control": 0.22384251654148102,
+        "delta": 0.000271528959274292,
+        "pvalue": 0.9502753615379333,
+        "test": "patient-level Mann-Whitney"
+      },
+      "null_cd8_tem": {
+        "note": "Mean-score null was not rerun; AUCell is the primary score."
+      }
+    },
+    "activation": {
+      "CD8 T": {
+        "n_case": 12,
+        "n_control": 32,
+        "mean_case": 0.25143525444190745,
+        "mean_control": 0.3252275180611175,
+        "delta": -0.07379226361921004,
+        "pvalue": 0.15013820937478486,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD8 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.22482014784910784,
+        "mean_control": 0.2505244735724844,
+        "delta": -0.02570432572337658,
+        "pvalue": 0.2810544297434443,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 T": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.2240105285190875,
+        "mean_control": 0.28583472828861445,
+        "delta": -0.06182419976952694,
+        "pvalue": 0.09572767466751508,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.22842502992733776,
+        "mean_control": 0.3251562673692205,
+        "delta": -0.09673123744188272,
+        "pvalue": 0.008147719869361025,
+        "test": "patient-level Mann-Whitney"
+      },
+      "null_cd8_tem": {
+        "observed_delta": -0.025705649112082646,
+        "null_mean": 0.0010401225153100118,
+        "p_empirical": 0.03,
+        "n_null": 100,
+        "method": "rank-based AUCell, ranks computed once",
+        "decoupler_observed_delta": -0.02570432572337658
+      }
+    },
+    "activation_mean_sensitivity": {
+      "CD8 T": {
+        "n_case": 12,
+        "n_control": 32,
+        "mean_case": 0.9510946869850159,
+        "mean_control": 1.2082138061523438,
+        "delta": -0.2571191191673279,
+        "pvalue": 0.11086548864841461,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD8 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.8437156081199646,
+        "mean_control": 1.0081157684326172,
+        "delta": -0.1644001603126526,
+        "pvalue": 0.045020900666713715,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 T": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.7990044355392456,
+        "mean_control": 1.048088550567627,
+        "delta": -0.24908411502838135,
+        "pvalue": 0.036300405859947205,
+        "test": "patient-level Mann-Whitney"
+      },
+      "CD4 TEM": {
+        "n_case": 14,
+        "n_control": 45,
+        "mean_case": 0.8546174764633179,
+        "mean_control": 1.1589949131011963,
+        "delta": -0.3043774366378784,
+        "pvalue": 0.008587117306888103,
+        "test": "patient-level Mann-Whitney"
+      },
+      "null_cd8_tem": {
+        "note": "Mean-score null was not rerun; AUCell is the primary score."
+      }
+    }
+  }
+}

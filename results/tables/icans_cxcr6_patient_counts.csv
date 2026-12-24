@@ -1,0 +1,6 @@
+patient_id,n_positive,contrast
+ICANS1,23,CXCR6pos_vs_CXCR6neg
+ICANS2,1131,CXCR6pos_vs_CXCR6neg
+ICANS3,474,CXCR6pos_vs_CXCR6neg
+ICANS4,166,CXCR6pos_vs_CXCR6neg
+ICANS5,706,CXCR6pos_vs_CXCR6neg

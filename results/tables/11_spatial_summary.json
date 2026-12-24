@@ -1,0 +1,389 @@
+{
+  "sample": "GSM8968967 (ICANS Visium HD)",
+  "deposited_bin_um": 8.0,
+  "primary_analysis_bin_um": 64,
+  "why_rebinned": "CXCR6 is detected in only ~0.01% of native 8 um bins, which cannot support an adjacency test; bins were summed into squares and every scale is reported.",
+  "detection_by_scale": [
+    {
+      "bin_um": 8,
+      "n_bins": 291208,
+      "median_counts_per_bin": 44.0,
+      "n_CXCL16_pos": 960,
+      "pct_CXCL16_pos": 0.3296612730419494,
+      "n_CXCR6_pos": 14,
+      "pct_CXCR6_pos": 0.004807560231861762
+    },
+    {
+      "bin_um": 16,
+      "n_bins": 79306,
+      "median_counts_per_bin": 166.0,
+      "n_CXCL16_pos": 943,
+      "pct_CXCL16_pos": 1.1890651400902832,
+      "n_CXCR6_pos": 14,
+      "pct_CXCR6_pos": 0.01765314099815903
+    },
+    {
+      "bin_um": 32,
+      "n_bins": 22077,
+      "median_counts_per_bin": 609.0,
+      "n_CXCL16_pos": 905,
+      "pct_CXCL16_pos": 4.099288852652081,
+      "n_CXCR6_pos": 14,
+      "pct_CXCR6_pos": 0.06341441319019794
+    },
+    {
+      "bin_um": 64,
+      "n_bins": 6517,
+      "median_counts_per_bin": 2043.0,
+      "n_CXCL16_pos": 814,
+      "pct_CXCL16_pos": 12.490409697713673,
+      "n_CXCR6_pos": 14,
+      "pct_CXCR6_pos": 0.21482277121374865
+    },
+    {
+      "bin_um": 128,
+      "n_bins": 2011,
+      "median_counts_per_bin": 6083.0,
+      "n_CXCL16_pos": 590,
+      "pct_CXCL16_pos": 29.338637493784187,
+      "n_CXCR6_pos": 14,
+      "pct_CXCR6_pos": 0.69617105917454
+    }
+  ],
+  "colocalisation": [
+    {
+      "bin_um": 8,
+      "x": "CXCL16",
+      "y": "myeloid_score",
+      "spearman_rho": 0.024782378217504515,
+      "p": 8.410581945171489e-41,
+      "n_bins": 291208
+    },
+    {
+      "bin_um": 8,
+      "x": "CXCL16",
+      "y": "tcell_score",
+      "spearman_rho": 0.00740523863816044,
+      "p": 6.437340277652089e-05,
+      "n_bins": 291208
+    },
+    {
+      "bin_um": 8,
+      "x": "CXCL16",
+      "y": "choroid_score",
+      "spearman_rho": -0.0013976496426178538,
+      "p": 0.45071684670195206,
+      "n_bins": 291208
+    },
+    {
+      "bin_um": 8,
+      "x": "CXCR6",
+      "y": "tcell_score",
+      "spearman_rho": 0.014957584704266775,
+      "p": 6.910958245794993e-16,
+      "n_bins": 291208
+    },
+    {
+      "bin_um": 8,
+      "x": "CXCR6",
+      "y": "myeloid_score",
+      "spearman_rho": 0.0014789384252661068,
+      "p": 0.4248201326549687,
+      "n_bins": 291208
+    },
+    {
+      "bin_um": 8,
+      "x": "CXCR6",
+      "y": "CXCL16",
+      "spearman_rho": -0.0003987704936849838,
+      "p": 0.8296189034864832,
+      "n_bins": 291208
+    },
+    {
+      "bin_um": 16,
+      "x": "CXCL16",
+      "y": "myeloid_score",
+      "spearman_rho": 0.057109140077928916,
+      "p": 2.7403159415967675e-58,
+      "n_bins": 79306
+    },
+    {
+      "bin_um": 16,
+      "x": "CXCL16",
+      "y": "tcell_score",
+      "spearman_rho": 0.021780304606661742,
+      "p": 8.556058006077198e-10,
+      "n_bins": 79306
+    },
+    {
+      "bin_um": 16,
+      "x": "CXCL16",
+      "y": "choroid_score",
+      "spearman_rho": -0.009827629390117788,
+      "p": 0.005646838535548213,
+      "n_bins": 79306
+    },
+    {
+      "bin_um": 16,
+      "x": "CXCR6",
+      "y": "tcell_score",
+      "spearman_rho": 0.014475170776654729,
+      "p": 4.570910364707887e-05,
+      "n_bins": 79306
+    },
+    {
+      "bin_um": 16,
+      "x": "CXCR6",
+      "y": "myeloid_score",
+      "spearman_rho": 0.0017195537683973765,
+      "p": 0.6282142878310326,
+      "n_bins": 79306
+    },
+    {
+      "bin_um": 16,
+      "x": "CXCR6",
+      "y": "CXCL16",
+      "spearman_rho": -0.0014576031294053528,
+      "p": 0.6814582399428072,
+      "n_bins": 79306
+    },
+    {
+      "bin_um": 32,
+      "x": "CXCL16",
+      "y": "myeloid_score",
+      "spearman_rho": 0.11585231851890841,
+      "p": 7.788187727306456e-67,
+      "n_bins": 22077
+    },
+    {
+      "bin_um": 32,
+      "x": "CXCL16",
+      "y": "tcell_score",
+      "spearman_rho": 0.05192638998824793,
+      "p": 1.1617809265664088e-14,
+      "n_bins": 22077
+    },
+    {
+      "bin_um": 32,
+      "x": "CXCL16",
+      "y": "choroid_score",
+      "spearman_rho": -0.027855965450648917,
+      "p": 3.4806299759403814e-05,
+      "n_bins": 22077
+    },
+    {
+      "bin_um": 32,
+      "x": "CXCR6",
+      "y": "tcell_score",
+      "spearman_rho": 0.019999716384554084,
+      "p": 0.0029610479278246943,
+      "n_bins": 22077
+    },
+    {
+      "bin_um": 32,
+      "x": "CXCR6",
+      "y": "myeloid_score",
+      "spearman_rho": 0.007563129717777402,
+      "p": 0.2611372235662112,
+      "n_bins": 22077
+    },
+    {
+      "bin_um": 32,
+      "x": "CXCR6",
+      "y": "CXCL16",
+      "spearman_rho": 0.0035079367541556786,
+      "p": 0.602232368195041,
+      "n_bins": 22077
+    },
+    {
+      "bin_um": 64,
+      "x": "CXCL16",
+      "y": "myeloid_score",
+      "spearman_rho": 0.2470563253268076,
+      "p": 3.1902975503429325e-91,
+      "n_bins": 6517
+    },
+    {
+      "bin_um": 64,
+      "x": "CXCL16",
+      "y": "tcell_score",
+      "spearman_rho": 0.11459418187674238,
+      "p": 1.6986004168522367e-20,
+      "n_bins": 6517
+    },
+    {
+      "bin_um": 64,
+      "x": "CXCL16",
+      "y": "choroid_score",
+      "spearman_rho": -0.06704245862477118,
+      "p": 6.052046436379323e-08,
+      "n_bins": 6517
+    },
+    {
+      "bin_um": 64,
+      "x": "CXCR6",
+      "y": "tcell_score",
+      "spearman_rho": 0.021822156241947534,
+      "p": 0.07814882485503614,
+      "n_bins": 6517
+    },
+    {
+      "bin_um": 64,
+      "x": "CXCR6",
+      "y": "myeloid_score",
+      "spearman_rho": 0.0252254333962194,
+      "p": 0.04171716863706947,
+      "n_bins": 6517
+    },
+    {
+      "bin_um": 64,
+      "x": "CXCR6",
+      "y": "CXCL16",
+      "spearman_rho": 0.021365118305134326,
+      "p": 0.08459454513272734,
+      "n_bins": 6517
+    },
+    {
+      "bin_um": 128,
+      "x": "CXCL16",
+      "y": "myeloid_score",
+      "spearman_rho": 0.44799002923966197,
+      "p": 7.46400108120702e-100,
+      "n_bins": 2011
+    },
+    {
+      "bin_um": 128,
+      "x": "CXCL16",
+      "y": "tcell_score",
+      "spearman_rho": 0.27373439425250945,
+      "p": 6.801087232862354e-36,
+      "n_bins": 2011
+    },
+    {
+      "bin_um": 128,
+      "x": "CXCL16",
+      "y": "choroid_score",
+      "spearman_rho": -0.12885797887317155,
+      "p": 6.666054988831137e-09,
+      "n_bins": 2011
+    },
+    {
+      "bin_um": 128,
+      "x": "CXCR6",
+      "y": "tcell_score",
+      "spearman_rho": 0.09070747643571188,
+      "p": 4.6297427825497686e-05,
+      "n_bins": 2011
+    },
+    {
+      "bin_um": 128,
+      "x": "CXCR6",
+      "y": "myeloid_score",
+      "spearman_rho": 0.06517263275930277,
+      "p": 0.0034567072556095793,
+      "n_bins": 2011
+    },
+    {
+      "bin_um": 128,
+      "x": "CXCR6",
+      "y": "CXCL16",
+      "spearman_rho": 0.03546218461158414,
+      "p": 0.11188357993276421,
+      "n_bins": 2011
+    }
+  ],
+  "adjacency_by_scale": [
+    {
+      "bin_um": 8,
+      "n_bins": 291208,
+      "n_CXCR6_pos_bins": 14,
+      "spearman_cxcr6_vs_neighbour_cxcl16": 0.0019381945885117778,
+      "permutation_p_rho": 0.27944111776447106,
+      "mean_neighbour_CXCL16_CXCR6pos": 0.028836527839303017,
+      "mean_neighbour_CXCL16_CXCR6neg": 0.015345964580774307,
+      "delta": 0.01349056325852871,
+      "permutation_p_delta": 0.2634730538922156,
+      "n_permutations": 500,
+      "testable": true
+    },
+    {
+      "bin_um": 16,
+      "n_bins": 79306,
+      "n_CXCR6_pos_bins": 14,
+      "spearman_cxcr6_vs_neighbour_cxcl16": 0.0023947805636955572,
+      "permutation_p_rho": 0.5429141716566867,
+      "mean_neighbour_CXCL16_CXCR6pos": 0.056936703622341156,
+      "mean_neighbour_CXCL16_CXCR6neg": 0.04087716341018677,
+      "delta": 0.01605954021215439,
+      "permutation_p_delta": 0.27345309381237526,
+      "n_permutations": 500,
+      "testable": true
+    },
+    {
+      "bin_um": 32,
+      "n_bins": 22077,
+      "n_CXCR6_pos_bins": 14,
+      "spearman_cxcr6_vs_neighbour_cxcl16": 0.006825253272859136,
+      "permutation_p_rho": 0.2954091816367265,
+      "mean_neighbour_CXCL16_CXCR6pos": 0.11296151578426361,
+      "mean_neighbour_CXCL16_CXCR6neg": 0.09395995736122131,
+      "delta": 0.019001558423042297,
+      "permutation_p_delta": 0.35528942115768464,
+      "n_permutations": 500,
+      "testable": true
+    },
+    {
+      "bin_um": 64,
+      "n_bins": 6517,
+      "n_CXCR6_pos_bins": 14,
+      "spearman_cxcr6_vs_neighbour_cxcl16": 0.009625299193434977,
+      "permutation_p_rho": 0.43912175648702595,
+      "mean_neighbour_CXCL16_CXCR6pos": 0.18034373223781586,
+      "mean_neighbour_CXCL16_CXCR6neg": 0.16853561997413635,
+      "delta": 0.011808112263679504,
+      "permutation_p_delta": 0.3912175648702595,
+      "n_permutations": 500,
+      "testable": true
+    },
+    {
+      "bin_um": 128,
+      "n_bins": 2011,
+      "n_CXCR6_pos_bins": 14,
+      "spearman_cxcr6_vs_neighbour_cxcl16": 0.06873781487833293,
+      "permutation_p_rho": 0.001996007984031936,
+      "mean_neighbour_CXCL16_CXCR6pos": 0.3719501495361328,
+      "mean_neighbour_CXCL16_CXCR6neg": 0.2321757674217224,
+      "delta": 0.1397743821144104,
+      "permutation_p_delta": 0.015968063872255488,
+      "n_permutations": 500,
+      "testable": true
+    }
+  ],
+  "adjacency_testable": false,
+  "adjacency_verdict": "NOT TESTABLE in this deposit. CXCR6 is detected in only 14 bins at every scale, i.e. the section carries ~14 CXCR6 UMIs in total, so the CXCL16-next-to-CXCR6 adjacency reported by Lu et al. cannot be confirmed or refuted here. A nominal signal appears only at 128 um, which is not consistent across scales and rests on those same few bins.",
+  "choroid_verdict": "CXCL16 is NOT enriched in the choroid-plexus module in this section (mean 0.130 in TTR/FOLR1-high bins vs 0.176 elsewhere, one-sided p=0.457). The guide expected choroid-plexus localisation; this single deposited section does not show it, while the myeloid association is strong.",
+  "headline": "CXCL16 co-localises with the myeloid module in ICANS brain tissue (Spearman rho=0.247, myeloid-high bins 0.293 vs myeloid-low 0.044), confirming the CSF sanity gate in situ. CXCR6 is too sparse in this section to test adjacency.",
+  "cxcl16_myeloid_high_vs_low": {
+    "bin_um": 64,
+    "myeloid_high_mean_CXCL16": 0.2928444445133209,
+    "myeloid_low_mean_CXCL16": 0.04400283843278885,
+    "mannwhitney_p_one_sided": 0.0
+  },
+  "cxcl16_choroid_plexus": {
+    "bin_um": 64,
+    "choroid_high_mean_CXCL16": 0.1297684609889984,
+    "choroid_low_mean_CXCL16": 0.17610643804073334,
+    "mannwhitney_p_one_sided": 0.45715615153312683,
+    "markers": [
+      "TTR",
+      "FOLR1",
+      "CLIC6",
+      "KCNJ13",
+      "PRLR",
+      "OTX2",
+      "AQP1"
+    ]
+  },
+  "seed": 42,
+  "caveat": "Bins are not single cells, so a bin can hold more than one cell type; this supports co-localisation and adjacency, not direct contact. One section, one patient, so it is a qualitative check on the CSF result."
+}

@@ -1,0 +1,161 @@
+{
+  "prior": "NicheNet published prior model, Zenodo 3260758 (ligand_target_matrix.rds, lr_network.rds)",
+  "implementation": "nichenetr::predict_ligand_activities reimplemented in Python; AUPR, AUROC and Pearson of ligand regulatory potential against the gene set, over the receiver's expressed-gene background",
+  "receiver": "CXCR6+ T cells at ICANS onset",
+  "n_receiver_cells": 2500,
+  "senders": {
+    "myeloid": [
+      "classical monocyte",
+      "non-classical monocyte",
+      "dendritic cell"
+    ],
+    "t_cells": [
+      "CD4 T",
+      "CD8 T",
+      "CD4 TEM",
+      "CD8 TEM",
+      "Treg"
+    ]
+  },
+  "n_background_genes": 5792,
+  "n_candidate_ligands": 110,
+  "n_ligands_with_expressed_receptor": 84,
+  "primary_gene_set": "icans_tcell_up_vs_IIH",
+  "gene_sets": {
+    "signature_core_plus_activation": {
+      "n_genes": 8,
+      "n_genes_in_background": 8,
+      "ran": true,
+      "top10_ligands_with_expressed_receptor": [
+        "CCL2",
+        "HMGB2",
+        "CD28",
+        "CD86",
+        "IL10",
+        "IL18",
+        "SPP1",
+        "TGFB1",
+        "GZMB",
+        "ICAM3"
+      ],
+      "cxcl16_rank_pearson": 39,
+      "cxcl16_pearson": -0.00342789411889958,
+      "n_ligands_scored": 110
+    },
+    "cxcr6_pos_vs_neg_up": {
+      "n_genes": 15,
+      "n_genes_in_background": 12,
+      "ran": true,
+      "top10_ligands_with_expressed_receptor": [
+        "CCL2",
+        "CXCL16",
+        "CD28",
+        "HMGB2",
+        "APP",
+        "IL10",
+        "CD86",
+        "IL18",
+        "SELL",
+        "APOE"
+      ],
+      "cxcl16_rank_pearson": 2,
+      "cxcl16_pearson": 0.0738444996879769,
+      "n_ligands_scored": 110
+    },
+    "icans_tcell_up_vs_IIH": {
+      "n_genes": 1048,
+      "n_genes_in_background": 999,
+      "ran": true,
+      "top10_ligands_with_expressed_receptor": [
+        "IL18",
+        "PECAM1",
+        "CD28",
+        "CALM1",
+        "ITGB7",
+        "ITGAM",
+        "CD226",
+        "PTPRC",
+        "GZMB",
+        "CCL3"
+      ],
+      "cxcl16_rank_pearson": 25,
+      "cxcl16_pearson": 0.12294053068874988,
+      "n_ligands_scored": 110
+    }
+  },
+  "top_ligands_primary": [
+    "IL18",
+    "PECAM1",
+    "CD28",
+    "CALM1",
+    "ITGB7",
+    "ITGAM",
+    "CD226",
+    "PTPRC",
+    "GZMB",
+    "CCL3",
+    "PIK3CB",
+    "CD2",
+    "ITGB2",
+    "FASLG",
+    "CCL4",
+    "A2M",
+    "CXCL16",
+    "SELL",
+    "PLXNB2",
+    "VEGFB"
+  ],
+  "guide_candidates": [
+    {
+      "ligand": "IL18",
+      "pearson": 0.13658602070800527,
+      "aupr": 0.24464119136342266,
+      "auroc": 0.6138796839819164,
+      "rank_pearson": 3,
+      "rank_aupr": 5,
+      "receptor_expressed_on_receiver": true,
+      "expressed_in_myeloid_sender": true
+    },
+    {
+      "ligand": "CD40LG",
+      "pearson": 0.12611657262698636,
+      "aupr": 0.2426926645896917,
+      "auroc": 0.6122304236220364,
+      "rank_pearson": 15,
+      "rank_aupr": 8,
+      "receptor_expressed_on_receiver": false,
+      "expressed_in_myeloid_sender": false
+    },
+    {
+      "ligand": "CXCL16",
+      "pearson": 0.12294053068874988,
+      "aupr": 0.2349826770207758,
+      "auroc": 0.5949401310344352,
+      "rank_pearson": 25,
+      "rank_aupr": 35,
+      "receptor_expressed_on_receiver": true,
+      "expressed_in_myeloid_sender": true
+    },
+    {
+      "ligand": "CCL5",
+      "pearson": 0.11448655668919853,
+      "aupr": 0.2397067135459277,
+      "auroc": 0.6035766624124647,
+      "rank_pearson": 39,
+      "rank_aupr": 17,
+      "receptor_expressed_on_receiver": true,
+      "expressed_in_myeloid_sender": true
+    },
+    {
+      "ligand": "IL16",
+      "pearson": 0.07890473873337404,
+      "aupr": 0.2094336882569181,
+      "auroc": 0.5664888756897937,
+      "rank_pearson": 91,
+      "rank_aupr": 100,
+      "receptor_expressed_on_receiver": true,
+      "expressed_in_myeloid_sender": true
+    }
+  ],
+  "caveat": "NicheNet's prior is built mainly from well-studied ligands, so the ranking carries a popularity bias toward famous cytokines. Treat it as hypotheses."
+}

@@ -1,0 +1,365 @@
+{
+  "icans_cells": 8661,
+  "icans_genes": 60673,
+  "icans_patients": [
+    {
+      "condition": "ICANS",
+      "patient_id": "ICANS1",
+      "n": 31
+    },
+    {
+      "condition": "ICANS",
+      "patient_id": "ICANS2",
+      "n": 2002
+    },
+    {
+      "condition": "ICANS",
+      "patient_id": "ICANS3",
+      "n": 603
+    },
+    {
+      "condition": "ICANS",
+      "patient_id": "ICANS4",
+      "n": 495
+    },
+    {
+      "condition": "ICANS",
+      "patient_id": "ICANS5",
+      "n": 1585
+    },
+    {
+      "condition": "IIH",
+      "patient_id": "IIH1",
+      "n": 1319
+    },
+    {
+      "condition": "IIH",
+      "patient_id": "IIH2",
+      "n": 1117
+    },
+    {
+      "condition": "IIH",
+      "patient_id": "IIH3",
+      "n": 848
+    },
+    {
+      "condition": "IIH",
+      "patient_id": "IIH4",
+      "n": 229
+    },
+    {
+      "condition": "post-ICANS",
+      "patient_id": "ICANS1",
+      "n": 392
+    },
+    {
+      "condition": "pre-ICANS",
+      "patient_id": "ICANS1",
+      "n": 40
+    }
+  ],
+  "ad_cells": 70391,
+  "ad_genes": 19689,
+  "ad_patients": [
+    {
+      "condition": "Healthy",
+      "patient_id": "A1",
+      "n": 684
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "A2",
+      "n": 4169
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "A4",
+      "n": 1682
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "A5",
+      "n": 1001
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "A7",
+      "n": 1239
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "A8",
+      "n": 151
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "B2",
+      "n": 843
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "B3",
+      "n": 668
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "B5",
+      "n": 484
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "B8",
+      "n": 1114
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "C1",
+      "n": 2362
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "C2",
+      "n": 431
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "C3",
+      "n": 810
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "C4",
+      "n": 1300
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "C6",
+      "n": 990
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "C8",
+      "n": 368
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "D1",
+      "n": 1453
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "D4",
+      "n": 394
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "D5",
+      "n": 174
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "D6",
+      "n": 620
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "D8",
+      "n": 395
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "E2",
+      "n": 1230
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "E3",
+      "n": 2467
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "E8",
+      "n": 1383
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F1",
+      "n": 1601
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F2",
+      "n": 4645
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F3",
+      "n": 611
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F4",
+      "n": 1925
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F6",
+      "n": 608
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F7",
+      "n": 1314
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "F8",
+      "n": 1047
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G1",
+      "n": 1188
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G2",
+      "n": 2542
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G3",
+      "n": 614
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G4",
+      "n": 719
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G5",
+      "n": 232
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G7",
+      "n": 1059
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "G8",
+      "n": 875
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H2",
+      "n": 497
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H3",
+      "n": 2421
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H4",
+      "n": 635
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H5",
+      "n": 3672
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H6",
+      "n": 636
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H7",
+      "n": 564
+    },
+    {
+      "condition": "Healthy",
+      "patient_id": "H8",
+      "n": 450
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "A6",
+      "n": 1316
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "B1",
+      "n": 966
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "B4",
+      "n": 574
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "B6",
+      "n": 309
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "B7",
+      "n": 1569
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "C5",
+      "n": 307
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "D2",
+      "n": 2206
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "D3",
+      "n": 331
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "E1",
+      "n": 2219
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "E4",
+      "n": 1430
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "E5",
+      "n": 1398
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "E7",
+      "n": 447
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "G6",
+      "n": 803
+    },
+    {
+      "condition": "MCI/AD",
+      "patient_id": "H1",
+      "n": 2249
+    }
+  ],
+  "car_feature": null,
+  "cxcl16_in_icans": true,
+  "cxcl16_in_ad": true,
+  "cxcr6_in_icans": true,
+  "cxcr6_in_ad": true
+}

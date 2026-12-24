@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes
+prerank,SU_TRM,-9.920061e-01,-1.436598e+00,0.000000e+00,0.000000e+00,0.000000e+00,2/4,0.50%,CD69;RGS1

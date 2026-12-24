@@ -1,0 +1,286 @@
+{
+  "n_spearman_tests": 24,
+  "median_spearman_s4": 0.7006290914489329,
+  "cd8_tem_s5_spearman": [
+    0.7448580595406552
+  ],
+  "core_gsea": [
+    {
+      "tag": "s4_CD4+_T_Cells",
+      "n_genes_in_rank": 7,
+      "NES": 1.4829306381321667,
+      "FDR": 0.03496503496503497,
+      "ES": 0.8412668947049997,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "CD4+_T_Cells",
+      "shared_label": "CD4 TEM"
+    },
+    {
+      "tag": "s4_CD8+_T_Cells",
+      "n_genes_in_rank": 4,
+      "NES": 1.434958399782415,
+      "FDR": 0.05273069679849341,
+      "ES": 0.9180558182723408,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "CD8+_T_Cells",
+      "shared_label": "CD8 TEM"
+    },
+    {
+      "tag": "s4_T_Regulatory_Cells",
+      "n_genes_in_rank": 5,
+      "NES": 1.3738220518211524,
+      "FDR": 0.05873015873015873,
+      "ES": 0.9020149545503344,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "T_Regulatory_Cells",
+      "shared_label": "Treg"
+    },
+    {
+      "tag": "s4_NK_Cells",
+      "n_genes_in_rank": 3,
+      "NES": 1.399455769826416,
+      "FDR": 0.047244094488188976,
+      "ES": 0.9671724456647833,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "NK_Cells",
+      "shared_label": "NK"
+    },
+    {
+      "tag": "s4_DC",
+      "n_genes_in_rank": 4,
+      "NES": -0.9876486220281308,
+      "FDR": 0.5336048879837068,
+      "ES": -0.6322561637134907,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "DC",
+      "shared_label": "dendritic cell"
+    },
+    {
+      "tag": "s4_Classical_Monocytes",
+      "n_genes_in_rank": 4,
+      "NES": -1.3014354286719598,
+      "FDR": 0.15860735009671179,
+      "ES": -0.8493788044209647,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "Classical_Monocytes",
+      "shared_label": "classical monocyte"
+    },
+    {
+      "tag": "s4_Nonclassical_Monoctyes",
+      "n_genes_in_rank": 3,
+      "NES": -1.3051371861961394,
+      "FDR": 0.12931034482758622,
+      "ES": -0.9252277243349076,
+      "source": "S4 MAST diagnosis",
+      "published_cell_type": "Nonclassical_Monoctyes",
+      "shared_label": "non-classical monocyte"
+    },
+    {
+      "tag": "s5_CD4_TEM",
+      "n_genes_in_rank": 7,
+      "NES": 1.3821785358932244,
+      "FDR": 0.12476370510396975,
+      "ES": 0.850192835034739,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "CD4 TEM",
+      "shared_label": "CD4 TEM"
+    },
+    {
+      "tag": "s5_CD4_TCM",
+      "n_genes_in_rank": 7,
+      "NES": 1.4746011777743158,
+      "FDR": 0.05,
+      "ES": 0.8743881671121785,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "CD4 TCM",
+      "shared_label": "CD4 T"
+    },
+    {
+      "tag": "s5_CD8_TEM",
+      "n_genes_in_rank": 4,
+      "NES": 1.4872716446977727,
+      "FDR": 0.03992015968063872,
+      "ES": 0.9203868905989411,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "CD8 TEM",
+      "shared_label": "CD8 TEM"
+    },
+    {
+      "tag": "s5_CD8_TCM",
+      "n_genes_in_rank": 6,
+      "NES": 1.3595602975316081,
+      "FDR": 0.08183306055646482,
+      "ES": 0.848809364996453,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "CD8 TCM",
+      "shared_label": "CD8 T"
+    },
+    {
+      "tag": "s5_Treg",
+      "n_genes_in_rank": 3,
+      "NES": 1.2095522855577912,
+      "FDR": 0.2222222222222222,
+      "ES": 0.857059343584489,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "Treg",
+      "shared_label": "Treg"
+    },
+    {
+      "tag": "s5_NK",
+      "n_genes_in_rank": 3,
+      "NES": 1.3765067851798038,
+      "FDR": 0.045816733067729085,
+      "ES": 0.9641058639826606,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "NK",
+      "shared_label": "NK"
+    },
+    {
+      "tag": "s5_CD14_Mono",
+      "n_genes_in_rank": 4,
+      "NES": -0.8787118744685203,
+      "FDR": 0.6625766871165644,
+      "ES": -0.6034512394371263,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "CD14 Mono",
+      "shared_label": "classical monocyte"
+    },
+    {
+      "tag": "s5_CD16_Mono",
+      "n_genes_in_rank": 3,
+      "NES": -1.3819637726446137,
+      "FDR": 0.04092526690391459,
+      "ES": -0.9547518203210823,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "CD16 Mono",
+      "shared_label": "non-classical monocyte"
+    },
+    {
+      "tag": "s5_cDC2",
+      "n_genes_in_rank": 4,
+      "NES": -1.0046867261292889,
+      "FDR": 0.5233050847457628,
+      "ES": -0.6541510861367201,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "cDC2",
+      "shared_label": "dendritic cell"
+    },
+    {
+      "tag": "s5_cDC1",
+      "n_genes_in_rank": 4,
+      "NES": 1.0391721649131653,
+      "FDR": 0.46238532110091746,
+      "ES": 0.6857577230328015,
+      "source": "S5 CITE-seq diagnosis",
+      "published_cell_type": "cDC1",
+      "shared_label": "dendritic cell"
+    }
+  ],
+  "published_key_genes": [
+    {
+      "gene": "CXCR6",
+      "cell_type": "CD8+_T_Cells",
+      "found": true,
+      "avg_log2FC": 0.260900931990052,
+      "BH": 2.9713989980853e-11
+    },
+    {
+      "gene": "CXCR6",
+      "cell_type": "T_Regulatory_Cells",
+      "found": true,
+      "avg_log2FC": 0.316651621591369,
+      "BH": 0.00260956775621453
+    },
+    {
+      "gene": "FOXP3",
+      "cell_type": "T_Regulatory_Cells",
+      "found": true,
+      "avg_log2FC": 0.53461647065544,
+      "BH": 0.000282834461065132
+    },
+    {
+      "gene": "IL32",
+      "cell_type": "T_Regulatory_Cells",
+      "found": true,
+      "avg_log2FC": 0.501473567108861,
+      "BH": 2.94974924164333e-13
+    },
+    {
+      "gene": "APOC1",
+      "cell_type": "Classical_Monocytes",
+      "found": false
+    },
+    {
+      "gene": "APOC1",
+      "cell_type": null,
+      "found": true,
+      "avg_log2FC": -0.865972899018184,
+      "BH": 9.5952773283318e-31
+    },
+    {
+      "gene": "CXCR6",
+      "cell_type": "S5 CD8 TEM",
+      "found": true,
+      "avg_log2FC": 0.245852607265601,
+      "BH": 5.40530188697411e-10
+    }
+  ],
+  "s2": {
+    "age_n": 60559,
+    "sex_n": 60458,
+    "cxcr6_in_age": true,
+    "cxcr6_in_sex": true
+  },
+  "s3_sheets": [
+    "CD4+_T_Cells p-val",
+    "CD4+_T_Cells beta",
+    "CD8+_T_Cells p-val",
+    "CD8+_T_Cells beta",
+    "DC p-val",
+    "DC beta",
+    "NK_Cells p-val",
+    "NK_Cells beta",
+    "Nonclassical_Monocytes p-val",
+    "Nonclassical_Monocytes beta",
+    "Classical_Monocytes p-val",
+    "Classical_Monocytes beta",
+    "T_Regulatory_Cells p-val",
+    "T_Regulatory_Cells beta",
+    "Intermediate_Monocytes p-val",
+    "Intermediate_Monocytes beta"
+  ],
+  "s4_advanced_n": 7873,
+  "s6": {
+    "olink_columns": [
+      "CXCL16_partial_correlation"
+    ],
+    "somalogic_columns": [
+      "CXCL16_partial_correlation_with_NEFL"
+    ],
+    "olink_n": 386,
+    "somalogic_n": 62,
+    "note": "S6 is protein CXCL16 correlation, not a cell-type DE table. Used as context only."
+  },
+  "s4_top_published_types": [
+    {
+      "cell_type": "T_Regulatory_Cells",
+      "n_hits": 60
+    },
+    {
+      "cell_type": "Classical_Monocytes",
+      "n_hits": 53
+    },
+    {
+      "cell_type": "Nonclassical_Monoctyes",
+      "n_hits": 50
+    },
+    {
+      "cell_type": "NK_Cells",
+      "n_hits": 47
+    },
+    {
+      "cell_type": "CD8+_T_Cells",
+      "n_hits": 34
+    }
+  ]
+}

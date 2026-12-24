@@ -1,0 +1,67 @@
+{
+  "icans_design": "~ condition",
+  "ad_design": "~ condition + sex + age, age centered and scaled",
+  "icans_covariates_available": false,
+  "ad_counts_rounded_to_integer": true,
+  "ad_nonclassical_monocytes_recovered": false,
+  "icans_cxcr6": [
+    {
+      "shared_label": "CD4 TEM",
+      "log2FoldChange": 2.171167354953955,
+      "padj": 0.005471926944212684,
+      "padj_global": 0.012681237966217146
+    },
+    {
+      "shared_label": "CD8 TEM",
+      "log2FoldChange": 0.9455334687482202,
+      "padj": 0.014082568314253963,
+      "padj_global": 0.026911233755636307
+    },
+    {
+      "shared_label": "Treg",
+      "log2FoldChange": 2.5152249175107255,
+      "padj": 0.059525026929476504,
+      "padj_global": 0.059986945298495624
+    }
+  ],
+  "icans_cxcr6_up_in_tem": true,
+  "ad_cxcr6": [
+    {
+      "shared_label": "CD8 TEM",
+      "log2FoldChange": 0.3303796922310971,
+      "pvalue": 0.08813157008614672,
+      "padj": 0.8076733239899897,
+      "padj_global": 0.9998471514545608,
+      "ci_low": -0.04933654846740532,
+      "ci_high": 0.7100959329295995
+    },
+    {
+      "shared_label": "Treg",
+      "log2FoldChange": 0.8554131076035365,
+      "pvalue": 0.08275264231259263,
+      "padj": 0.9940055580708135,
+      "padj_global": 0.9998471514545608,
+      "ci_low": -0.11096975690422684,
+      "ci_high": 1.8217959721112997
+    },
+    {
+      "shared_label": "NK",
+      "log2FoldChange": 0.40814643520515204,
+      "pvalue": 0.17852246983472841,
+      "padj": 0.9999320589439551,
+      "padj_global": 0.9998471514545608,
+      "ci_low": -0.1864838611878903,
+      "ci_high": 1.0027767315981944
+    }
+  ],
+  "ad_cxcr6_up_in_cd8": true,
+  "ad_n_fdr_hits": 1,
+  "ad_top3_nominal_types": [
+    "CD4 TEM",
+    "CD8 TEM",
+    "classical monocyte"
+  ],
+  "ad_treg_or_monocyte_in_top3": true,
+  "ad_reproduction_fdr_pass": false,
+  "ad_reproduction_note": "Patient-level PyDESeq2 is more conservative than Piehl cell-level MAST. Directional CXCR6 recovery is required; FDR recovery of the published cell-level hits is not expected at this sample size."
+}

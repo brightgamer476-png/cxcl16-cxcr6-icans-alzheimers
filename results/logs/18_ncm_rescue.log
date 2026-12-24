@@ -1,0 +1,106 @@
+2026-12-23 23:14:24,119 | INFO | ICANS: 1147 myeloid cells to subcluster (pDC excluded)
+2026-12-23 23:14:30,867 | INFO | ICANS myeloid subclusters:
+myeloid_cluster  n_cells  nc_score  cl_score  pct_fcgr3a  pct_cd14  is_non_classical dataset           dominant_fine_label
+              0       20  0.285031  1.002880    5.000000 45.000000             False   ICANS                           DC2
+              1      163  0.527565  0.584151   26.993865 39.877301             False   ICANS Erythrophagocytic macrophages
+              2      132  1.166547  1.232738   84.848485 98.484848             False   ICANS                   Macrophages
+              3      121  0.664407  0.565088   14.049587 38.016529             False   ICANS                           DC2
+              4       25  0.933296  0.502048   64.000000 76.000000             False   ICANS                   Macrophages
+              5       66  0.987905  2.972406   45.454545 92.424242             False   ICANS           Classical monocytes
+              6       40  0.434516  0.425497   27.500000 42.500000             False   ICANS                   Macrophages
+              7       56  1.008313  1.515238   89.285714 91.071429             False   ICANS                   Macrophages
+              8       62  0.433819  1.408316   14.516129 70.967742             False   ICANS                   Macrophages
+              9       49  0.021912  0.008557    0.000000  0.000000             False   ICANS          Alveolar macrophages
+             10       60  0.349626  0.621113   16.666667 25.000000             False   ICANS          Alveolar macrophages
+             11       37  0.100646  0.188110    5.405405  0.000000             False   ICANS          Alveolar macrophages
+             12       97  0.552493  0.520532   46.391753 47.422680             False   ICANS          Alveolar macrophages
+             13       70  1.000280  1.352004   78.571429 97.142857             False   ICANS                            DC
+             14       90  0.486612  0.980138   37.777778 54.444444             False   ICANS                   Macrophages
+             15       25  0.712838  0.504968   16.000000 12.000000              True   ICANS                           DC2
+             16       34  0.633761  0.453448   52.941176 41.176471              True   ICANS                   Macrophages
+2026-12-23 23:14:30,871 | INFO | ICANS: rescued 59 non-classical monocytes from 2 clusters
+2026-12-23 23:14:31,197 | WARNING | ICANS: too few patients for NCM DE
+2026-12-23 23:14:34,035 | INFO | AD: 11598 myeloid cells to subcluster (pDC excluded)
+2026-12-23 23:14:43,043 | INFO | AD myeloid subclusters:
+myeloid_cluster  n_cells  nc_score  cl_score  pct_fcgr3a   pct_cd14  is_non_classical dataset           dominant_fine_label
+              0     2225  0.807383  0.428971   14.337079  39.011236             False      AD                           DC2
+              1      372  0.757585  0.431360   20.161290  48.924731             False      AD                           DC2
+              2      704  1.096847  0.928859   63.494318  90.198864             False      AD                           DC2
+              3      595  0.970697  1.902839   33.109244  89.747899             False      AD                           DC2
+              4      172  0.606152  0.273934    0.581395   2.325581             False      AD                           DC2
+              5      335  0.711004  0.305512    6.268657  29.253731             False      AD                           DC2
+              6      128  0.472299  0.137179    0.000000   0.781250             False      AD                           DC2
+              7     1024  1.321521  1.451325   86.914062 100.000000             False      AD                            DC
+              8     1336  1.199736  1.317119   69.461078  99.401198             False      AD                            DC
+              9     1020  1.163407  1.059222   79.803922  98.627451             False      AD                            DC
+             10     1561  0.915175  3.064096   17.937220  91.672005             False      AD           Classical monocytes
+             11      606  1.151587  1.319669   74.752475  99.669967             False      AD                            DC
+             12      289  1.008574  1.193034   35.640138  97.923875             False      AD                            DC
+             13      440  0.936654  1.179066   60.681818  85.454545             False      AD                           DC2
+             14       23  0.311400  0.209653   17.391304  34.782609             False      AD Erythrophagocytic macrophages
+             15      274  0.898996  0.904155   36.496350  77.737226             False      AD                            DC
+             16      203  1.072740  0.712156   47.783251  91.133005             False      AD                            DC
+             17       22  0.123524  0.459601    0.000000   0.000000             False      AD                           DC1
+             18       65  0.525458  0.405106   24.615385  30.769231             False      AD                           DC2
+             19      204  0.458792  0.333770    6.862745  17.647059             False      AD                           DC2
+2026-12-23 23:14:43,054 | INFO | AD: rescued 0 non-classical monocytes from 0 clusters
+2026-12-23 23:14:45,208 | WARNING | AD: too few rescued NCM cells for DE
+2026-12-23 23:14:45,216 | INFO | rescue counts:
+dataset  n_cells_total  n_non_classical_before  n_non_classical_after  pct_of_myeloid  n_patients_with_ncm
+  ICANS           8661                       0                     59        4.978903                    3
+     AD          70391                       0                      0        0.000000                    0
+2026-12-23 23:14:46,258 | INFO | wrote 18_ncm_* tables and figure_ncm_rescue
+2026-12-23 23:15:37,166 | INFO | ICANS: 1147 myeloid cells to subcluster (pDC excluded)
+2026-12-23 23:15:39,816 | INFO | ICANS myeloid subclusters:
+myeloid_cluster  n_cells  nc_score  cl_score  pct_fcgr3a  pct_cd14  is_non_classical  nc_over_cl_score  fcgr3a_over_cd14  rank_nc_like dataset           dominant_fine_label
+              0       20  0.285031  1.002880    5.000000 45.000000             False          0.284212          0.111111          32.0   ICANS                           DC2
+              1      163  0.527565  0.584151   26.993865 39.877301             False          0.903133          0.676923          18.0   ICANS Erythrophagocytic macrophages
+              2      132  1.166547  1.232738   84.848485 98.484848             False          0.946306          0.861538          13.0   ICANS                   Macrophages
+              3      121  0.664407  0.565088   14.049587 38.016529             False          1.175758          0.369565          18.0   ICANS                           DC2
+              4       25  0.933296  0.502048   64.000000 76.000000             False          1.858980          0.842105           8.0   ICANS                   Macrophages
+              5       66  0.987905  2.972406   45.454545 92.424242             False          0.332359          0.491803          27.0   ICANS           Classical monocytes
+              6       40  0.434516  0.425497   27.500000 42.500000             False          1.021198          0.647059          18.0   ICANS                   Macrophages
+              7       56  1.008313  1.515238   89.285714 91.071429             False          0.665449          0.980392          14.0   ICANS                   Macrophages
+              8       62  0.433819  1.408316   14.516129 70.967742             False          0.308041          0.204545          30.0   ICANS                   Macrophages
+              9       49  0.021912  0.008557    0.000000  0.000000             False          2.560628               NaN           NaN   ICANS          Alveolar macrophages
+             10       60  0.349626  0.621113   16.666667 25.000000             False          0.562903          0.666667          22.0   ICANS          Alveolar macrophages
+             11       37  0.100646  0.188110    5.405405  0.000000             False          0.535039               NaN           NaN   ICANS          Alveolar macrophages
+             12       97  0.552493  0.520532   46.391753 47.422680             False          1.061401          0.978261          10.0   ICANS          Alveolar macrophages
+             13       70  1.000280  1.352004   78.571429 97.142857             False          0.739850          0.808824          17.0   ICANS                            DC
+             14       90  0.486612  0.980138   37.777778 54.444444             False          0.496473          0.693878          22.0   ICANS                   Macrophages
+             15       25  0.712838  0.504968   16.000000 12.000000              True          1.411649          1.333333           4.0   ICANS                           DC2
+             16       34  0.633761  0.453448   52.941176 41.176471              True          1.397650          1.285714           6.0   ICANS                   Macrophages
+2026-12-23 23:15:39,820 | INFO | ICANS: rescued 59 non-classical monocytes from 2 clusters
+2026-12-23 23:15:40,186 | WARNING | ICANS: too few patients for NCM DE
+2026-12-23 23:15:43,794 | INFO | AD: 11598 myeloid cells to subcluster (pDC excluded)
+2026-12-23 23:15:50,577 | INFO | AD myeloid subclusters:
+myeloid_cluster  n_cells  nc_score  cl_score  pct_fcgr3a   pct_cd14  is_non_classical  nc_over_cl_score  fcgr3a_over_cd14  rank_nc_like dataset           dominant_fine_label
+              0     2225  0.807383  0.428971   14.337079  39.011236             False          1.882141          0.367512          18.0      AD                           DC2
+              1      372  0.757585  0.431360   20.161290  48.924731             False          1.756268          0.412088          16.0      AD                           DC2
+              2      704  1.096847  0.928859   63.494318  90.198864             False          1.180854          0.703937          16.0      AD                           DC2
+              3      595  0.970697  1.902839   33.109244  89.747899             False          0.510131          0.368914          31.0      AD                           DC2
+              4      172  0.606152  0.273934    0.581395   2.325581             False          2.212764          0.250000          19.0      AD                           DC2
+              5      335  0.711004  0.305512    6.268657  29.253731             False          2.327256          0.214286          19.0      AD                           DC2
+              6      128  0.472299  0.137179    0.000000   0.781250             False          3.442939          0.000000          20.0      AD                           DC2
+              7     1024  1.321521  1.451325   86.914062 100.000000             False          0.910562          0.869141          15.0      AD                            DC
+              8     1336  1.199736  1.317119   69.461078  99.401198             False          0.910879          0.698795          20.0      AD                            DC
+              9     1020  1.163407  1.059222   79.803922  98.627451             False          1.098360          0.809145          13.0      AD                            DC
+             10     1561  0.915175  3.064096   17.937220  91.672005             False          0.298677          0.195667          37.0      AD           Classical monocytes
+             11      606  1.151587  1.319669   74.752475  99.669967             False          0.872633          0.750000          19.0      AD                            DC
+             12      289  1.008574  1.193034   35.640138  97.923875             False          0.845386          0.363958          31.0      AD                            DC
+             13      440  0.936654  1.179066   60.681818  85.454545             False          0.794403          0.710106          22.0      AD                           DC2
+             14       23  0.311400  0.209653   17.391304  34.782609             False          1.485313          0.500000          16.0      AD Erythrophagocytic macrophages
+             15      274  0.898996  0.904155   36.496350  77.737226             False          0.994294          0.469484          22.0      AD                            DC
+             16      203  1.072740  0.712156   47.783251  91.133005             False          1.506328          0.524324          14.0      AD                            DC
+             17       22  0.123524  0.459601    0.000000   0.000000             False          0.268764               NaN           NaN      AD                           DC1
+             18       65  0.525458  0.405106   24.615385  30.769231             False          1.297088          0.800000          12.0      AD                           DC2
+             19      204  0.458792  0.333770    6.862745  17.647059             False          1.374577          0.388889          20.0      AD                           DC2
+2026-12-23 23:15:50,588 | INFO | AD: rescued 0 non-classical monocytes from 0 clusters
+2026-12-23 23:15:52,870 | WARNING | AD: too few rescued NCM cells for DE
+2026-12-23 23:15:52,876 | INFO | rescue counts:
+dataset  n_cells_total  n_non_classical_before  n_non_classical_after  pct_of_myeloid  n_patients_with_ncm
+  ICANS           8661                       0                     59        4.978903                    3
+     AD          70391                       0                      0        0.000000                    0
+2026-12-23 23:15:52,880 | INFO | NCM VERDICT ICANS: 59 non-classical monocytes rescued from 2 subcluster(s). They are a small fraction of the myeloid compartment and, in ICANS, too few per patient to support pseudobulk DE.
+2026-12-23 23:15:52,882 | INFO | NCM VERDICT AD: No non-classical monocytes recovered. In this deposit CD14 is detected in 0-100% of cells in every myeloid subcluster and no cluster has FCGR3A detected in more cells than CD14 (best ratio 0.87 in cluster 18, dominated by DC2). The canonical CD14-low/CD16-high population is therefore not separable here, which explains CellTypist's result rather than contradicting it, and the Piehl non-classical monocyte comparison stays uncomputable on this data.
+2026-12-23 23:15:53,901 | INFO | wrote 18_ncm_* tables and figure_ncm_rescue

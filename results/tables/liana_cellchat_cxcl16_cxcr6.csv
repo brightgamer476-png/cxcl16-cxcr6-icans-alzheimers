@@ -1,0 +1,5 @@
+run,best_lr_probs,best_pval,n_pairs
+AD_Healthy,0.0,1.0,6
+AD_MCI/AD,0.018486519015219204,0.0,6
+ICANS_ICANS,0.02885965680445219,0.0,8
+ICANS_IIH,0.0,1.0,3

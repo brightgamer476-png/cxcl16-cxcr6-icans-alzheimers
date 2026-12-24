@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes
+prerank,SU_TRM,9.846798e-01,1.746492e+00,0.000000e+00,0.000000e+00,0.000000e+00,2/9,0.29%,CXCR6;ITGA1

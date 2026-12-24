@@ -1,0 +1,86 @@
+2026-12-23 22:58:01,665 | INFO | CAR features detected: ['msgv_fmc63_28z', 'pELPs_19_BBz']
+2026-12-23 22:58:01,802 | INFO | CAR+ cells: 1948 / 8661 (22.5%)
+2026-12-23 22:58:01,847 | INFO | CAR by condition and cell type:
+ condition       shared_label  n_cells  n_car_pos  mean_car  pct_car_pos
+     ICANS              CD4 T       22          3  0.235201    13.636364
+     ICANS            CD4 TEM      627        191  0.526548    30.462520
+     ICANS            CD8 TEM     1861        583  0.513148    31.327243
+     ICANS               Treg     1708       1079  1.033905    63.173302
+     ICANS classical monocyte      416         20  0.080756     4.807692
+     ICANS     dendritic cell       74          1  0.015071     1.351351
+       IIH              CD4 T      421          4  0.014641     0.950119
+       IIH            CD4 TEM     1930         24  0.016301     1.243523
+       IIH            CD8 TEM      612          7  0.014575     1.143791
+       IIH                 NK       68          1  0.017325     1.470588
+       IIH               Treg       73          1  0.022144     1.369863
+       IIH classical monocyte      200          3  0.010282     1.500000
+       IIH     dendritic cell      199          8  0.027254     4.020101
+post-ICANS            CD4 TEM       27          6  0.497254    22.222222
+post-ICANS            CD8 TEM       64         13  0.497687    20.312500
+post-ICANS               Treg       14          4  0.703785    28.571429
+2026-12-23 22:58:01,869 | INFO | CAR by patient:
+patient_id  condition timepoint  n_cells  n_car_pos  pct_car_pos
+    ICANS1      ICANS     onset       31         18    58.064516
+    ICANS1 post-ICANS remission      392         23     5.867347
+    ICANS1  pre-ICANS       pre       40          0     0.000000
+    ICANS2      ICANS     onset     2002        930    46.453546
+    ICANS3      ICANS     onset      603        358    59.369818
+    ICANS4      ICANS     onset      495        143    28.888889
+    ICANS5      ICANS     onset     1585        428    27.003155
+      IIH1        IIH   control     1319         16     1.213040
+      IIH2        IIH   control     1117         15     1.342883
+      IIH3        IIH   control      848         17     2.004717
+      IIH4        IIH   control      229          0     0.000000
+2026-12-23 22:58:02,101 | INFO | CAR+ among CXCR6+ T cells: 51.1%, among CXCR6- T cells: 33.6% (Fisher OR=2.06, p=1.82e-29)
+2026-12-23 22:58:02,113 | INFO | patient-level CXCR6+ vs CXCR6- CAR%: n=4, Wilcoxon p=0.125
+2026-12-23 22:58:03,221 | INFO | signature dependence on CAR:
+        signature  n_genes  n_patients_paired  mean_car_pos  mean_car_neg  patient_delta_carpos_minus_carneg  patient_wilcoxon_p  cell_level_mannwhitney_p  cohens_d_cell_level  patient_fdr
+       count_core        7                  5      0.440247      0.278312                           0.143709              0.0625              7.453909e-58             0.504765     0.125000
+ count_activation        1                  5     -0.342144     -0.447256                           0.109127              0.0625              2.246729e-02             0.149612     0.125000
+      module_core        6                  5     -0.036788     -0.022887                          -0.009632              1.0000              2.220779e-01            -0.055786     1.000000
+module_activation        1                  5     -0.302434     -0.327938                           0.021693              0.4375              1.920920e-01             0.033328     0.583333
+2026-12-23 22:58:03,400 | INFO | CAR VERDICT: CAR construct features are present in GSE269379 (msgv_fmc63_28z, pELPs_19_BBz) and mark 1948 cells (22.5%). Decision 3 holds for the core signature: it does not separate CAR+ from CAR- T cells at the patient level (all FDR > 0.05), so it is not a CAR-driven signature and can legitimately be tested in AD, where no CAR T cells exist.
+2026-12-23 22:58:04,601 | INFO | wrote 16_car_* tables and figure_car
+2026-12-23 22:59:09,664 | INFO | CAR features detected: ['msgv_fmc63_28z', 'pELPs_19_BBz']
+2026-12-23 22:59:09,719 | INFO | CAR+ cells: 1948 / 8661 (22.5%)
+2026-12-23 22:59:09,733 | INFO | CAR by condition and cell type:
+ condition       shared_label  n_cells  n_car_pos  mean_car  pct_car_pos
+     ICANS              CD4 T       22          3  0.235201    13.636364
+     ICANS            CD4 TEM      627        191  0.526548    30.462520
+     ICANS            CD8 TEM     1861        583  0.513148    31.327243
+     ICANS               Treg     1708       1079  1.033905    63.173302
+     ICANS classical monocyte      416         20  0.080756     4.807692
+     ICANS     dendritic cell       74          1  0.015071     1.351351
+       IIH              CD4 T      421          4  0.014641     0.950119
+       IIH            CD4 TEM     1930         24  0.016301     1.243523
+       IIH            CD8 TEM      612          7  0.014575     1.143791
+       IIH                 NK       68          1  0.017325     1.470588
+       IIH               Treg       73          1  0.022144     1.369863
+       IIH classical monocyte      200          3  0.010282     1.500000
+       IIH     dendritic cell      199          8  0.027254     4.020101
+post-ICANS            CD4 TEM       27          6  0.497254    22.222222
+post-ICANS            CD8 TEM       64         13  0.497687    20.312500
+post-ICANS               Treg       14          4  0.703785    28.571429
+2026-12-23 22:59:09,742 | INFO | CAR by patient:
+patient_id  condition timepoint  n_cells  n_car_pos  pct_car_pos
+    ICANS1      ICANS     onset       31         18    58.064516
+    ICANS1 post-ICANS remission      392         23     5.867347
+    ICANS1  pre-ICANS       pre       40          0     0.000000
+    ICANS2      ICANS     onset     2002        930    46.453546
+    ICANS3      ICANS     onset      603        358    59.369818
+    ICANS4      ICANS     onset      495        143    28.888889
+    ICANS5      ICANS     onset     1585        428    27.003155
+      IIH1        IIH   control     1319         16     1.213040
+      IIH2        IIH   control     1117         15     1.342883
+      IIH3        IIH   control      848         17     2.004717
+      IIH4        IIH   control      229          0     0.000000
+2026-12-23 22:59:09,928 | INFO | CAR+ among CXCR6+ T cells: 51.1%, among CXCR6- T cells: 33.6% (Fisher OR=2.06, p=1.82e-29)
+2026-12-23 22:59:09,938 | INFO | patient-level CXCR6+ vs CXCR6- CAR%: n=4, Wilcoxon p=0.125
+2026-12-23 22:59:10,616 | INFO | signature dependence on CAR:
+        signature  n_genes  n_patients_paired  n_patients_higher_in_car_pos  direction_consistent  min_attainable_p_at_this_n  mean_car_pos  mean_car_neg  patient_delta_carpos_minus_carneg  patient_wilcoxon_p  cell_level_mannwhitney_p  cohens_d_cell_level  patient_fdr
+       count_core        7                  5                             5                  True                      0.0625      0.440247      0.278312                           0.143709              0.0625              7.453909e-58             0.504765     0.125000
+ count_activation        1                  5                             5                  True                      0.0625     -0.342144     -0.447256                           0.109127              0.0625              2.246729e-02             0.149612     0.125000
+      module_core        6                  5                             2                 False                      0.0625     -0.036788     -0.022887                          -0.009632              1.0000              2.220779e-01            -0.055786     1.000000
+module_activation        1                  5                             3                 False                      0.0625     -0.302434     -0.327938                           0.021693              0.4375              1.920920e-01             0.033328     0.583333
+2026-12-23 22:59:10,773 | INFO | CAR VERDICT: CAR construct features are present in GSE269379 (msgv_fmc63_28z, pELPs_19_BBz) and mark 1948 cells (22.5%), rising to 63% in some ICANS T-cell types against ~1% in IIH. count_core: Cohen's d=0.50 at cell level, 5/5 patients higher in CAR+ cells, patient p=0.0625 (floor 0.0625 at this n) -> CAR-linked module_core: Cohen's d=-0.06 at cell level, 2/5 patients higher in CAR+ cells, patient p=1 (floor 0.0625 at this n) -> CAR-independent Decision 3 is only partly satisfied: count_core tracks the CAR and its transfer to AD is confounded; module_core does not and is the CAR-clean signature to transfer. With 5 paired patients no Wilcoxon test here can reach FDR < 0.05, so this rests on effect size and direction, not significance.
+2026-12-23 22:59:11,619 | INFO | wrote 16_car_* tables and figure_car

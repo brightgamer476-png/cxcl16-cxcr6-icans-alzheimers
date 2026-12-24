@@ -1,0 +1,41 @@
+{
+  "n_shared_genes": 0,
+  "n_icans_only": 3312,
+  "n_ad_only": 1,
+  "n_shared_pathways": 5,
+  "n_icans_only_pathways": 26,
+  "n_ad_only_pathways": 18,
+  "n_shared_lr": 1,
+  "concordance": [
+    {
+      "shared_label": "CD4 TEM",
+      "n_genes": 3570,
+      "spearman_rho": 0.16508384012361044,
+      "pvalue": 3.1320965938409626e-23
+    },
+    {
+      "shared_label": "CD8 TEM",
+      "n_genes": 4077,
+      "spearman_rho": 0.029682244235665668,
+      "pvalue": 0.0580806229596376
+    },
+    {
+      "shared_label": "Treg",
+      "n_genes": 4513,
+      "spearman_rho": 0.09005738999059075,
+      "pvalue": 1.3561877043120002e-09
+    },
+    {
+      "shared_label": "classical monocyte",
+      "n_genes": 4031,
+      "spearman_rho": 0.013633860907460268,
+      "pvalue": 0.3868260183663558
+    },
+    {
+      "shared_label": "dendritic cell",
+      "n_genes": 6290,
+      "spearman_rho": 0.021943200366304722,
+      "pvalue": 0.08182946642793686
+    }
+  ]
+}

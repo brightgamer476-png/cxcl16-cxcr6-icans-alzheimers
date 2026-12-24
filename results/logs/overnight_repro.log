@@ -1,0 +1,3 @@
+2026-12-24T03:06:18 | results/ restored from the verified backup
+2026-12-24T03:06:39 | data/processed/ restored
+2026-12-24T03:06:39 | RUN FAILED at 21_verify.py; verified state restored

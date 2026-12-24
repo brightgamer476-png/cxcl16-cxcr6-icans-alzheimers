@@ -1,0 +1,15 @@
+2026-12-22 02:05:37,793 | INFO | ICANS_ICANS communication cells=1696 labels=['CD4 TEM', 'CD8 TEM', 'Treg', 'classical monocyte', 'dendritic cell', 'CD4 T']
+2026-12-22 02:05:46,302 | INFO | ICANS_IIH communication cells=1750 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'classical monocyte', 'dendritic cell', 'Treg', 'NK', 'B/plasma']
+2026-12-22 02:05:56,661 | INFO | AD_MCI/AD communication cells=2886 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'NK', 'Treg', 'classical monocyte', 'dendritic cell', 'CD8 T', 'B/plasma']
+2026-12-22 02:06:09,534 | INFO | AD_Healthy communication cells=3338 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'NK', 'Treg', 'classical monocyte', 'dendritic cell', 'CD8 T', 'B/plasma']
+2026-12-22 02:06:15,690 | INFO | communication step complete
+2026-12-22 10:40:01,574 | INFO | ICANS_ICANS communication cells=1696 labels=['CD4 TEM', 'CD8 TEM', 'Treg', 'classical monocyte', 'dendritic cell', 'CD4 T']
+2026-12-22 10:40:24,484 | INFO | ICANS_IIH communication cells=1750 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'classical monocyte', 'dendritic cell', 'Treg', 'NK', 'B/plasma']
+2026-12-22 10:40:44,558 | INFO | AD_MCI/AD communication cells=2886 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'NK', 'Treg', 'classical monocyte', 'dendritic cell', 'CD8 T', 'B/plasma']
+2026-12-22 10:41:09,854 | INFO | AD_Healthy communication cells=3338 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'NK', 'Treg', 'classical monocyte', 'dendritic cell', 'CD8 T', 'B/plasma']
+2026-12-22 10:41:27,690 | INFO | communication step complete
+2026-12-22 10:42:12,154 | INFO | ICANS_ICANS communication cells=1696 labels=['CD4 TEM', 'CD8 TEM', 'Treg', 'classical monocyte', 'dendritic cell', 'CD4 T']
+2026-12-22 10:42:44,353 | INFO | ICANS_IIH communication cells=1750 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'classical monocyte', 'dendritic cell', 'Treg', 'NK', 'B/plasma']
+2026-12-22 10:43:22,037 | INFO | AD_MCI/AD communication cells=2886 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'NK', 'Treg', 'classical monocyte', 'dendritic cell', 'CD8 T', 'B/plasma']
+2026-12-22 10:44:10,238 | INFO | AD_Healthy communication cells=3338 labels=['CD4 T', 'CD4 TEM', 'CD8 TEM', 'NK', 'Treg', 'classical monocyte', 'dendritic cell', 'CD8 T', 'B/plasma']
+2026-12-22 10:44:44,167 | INFO | communication step complete

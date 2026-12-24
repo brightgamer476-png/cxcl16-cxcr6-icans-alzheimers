@@ -1,0 +1,51 @@
+2026-12-22 02:02:57,075 | INFO | ICANS CD4 T: too few patients case=1 control=4
+2026-12-22 02:03:03,679 | INFO | ICANS CD4 TEM DE genes=3695
+2026-12-22 02:03:06,032 | INFO | ICANS CD8 TEM DE genes=4988
+2026-12-22 02:03:08,367 | INFO | ICANS Treg DE genes=6234
+2026-12-22 02:03:08,382 | INFO | ICANS NK: too few patients case=0 control=3
+2026-12-22 02:03:10,307 | INFO | ICANS classical monocyte DE genes=4170
+2026-12-22 02:03:13,250 | INFO | ICANS dendritic cell DE genes=6648
+2026-12-22 02:03:13,262 | INFO | ICANS B/plasma: no pseudobulk groups
+2026-12-22 02:03:29,847 | INFO | AD CD4 T DE genes=4523
+2026-12-22 02:03:29,879 | INFO | AD CD8 T: too few patients case=1 control=5
+2026-12-22 02:03:33,681 | INFO | AD CD4 TEM DE genes=4979
+2026-12-22 02:03:37,312 | INFO | AD CD8 TEM DE genes=4472
+2026-12-22 02:03:39,759 | INFO | AD Treg DE genes=4757
+2026-12-22 02:03:42,291 | INFO | AD NK DE genes=5013
+2026-12-22 02:03:45,697 | INFO | AD classical monocyte DE genes=6872
+2026-12-22 02:03:50,106 | INFO | AD dendritic cell DE genes=7665
+2026-12-22 02:03:50,127 | INFO | AD B/plasma: too few patients case=1 control=4
+2026-12-22 02:03:51,305 | INFO | CXCR6 contrast kept patients=['ICANS1', 'ICANS2', 'ICANS3', 'ICANS4', 'ICANS5'] dropped=[]
+2026-12-22 02:03:59,009 | INFO | DE step complete
+2026-12-22 10:10:04,625 | INFO | ICANS CD4 T: too few patients case=1 control=4
+2026-12-22 10:10:04,786 | INFO | ICANS CD4 TEM design=['condition'] continuous=[] case=4 control=3
+2026-12-22 10:10:17,407 | INFO | ICANS CD4 TEM DE genes=3695
+2026-12-22 10:10:17,980 | INFO | ICANS CD8 TEM design=['condition'] continuous=[] case=5 control=3
+2026-12-22 10:10:33,403 | INFO | ICANS CD8 TEM DE genes=4988
+2026-12-22 10:10:34,039 | INFO | ICANS Treg design=['condition'] continuous=[] case=5 control=3
+2026-12-22 10:10:52,102 | INFO | ICANS Treg DE genes=6234
+2026-12-22 10:10:52,154 | INFO | ICANS NK: too few patients case=0 control=3
+2026-12-22 10:10:52,324 | INFO | ICANS classical monocyte design=['condition'] continuous=[] case=4 control=3
+2026-12-22 10:11:05,686 | INFO | ICANS classical monocyte DE genes=4170
+2026-12-22 10:11:05,905 | INFO | ICANS dendritic cell design=['condition'] continuous=[] case=3 control=4
+2026-12-22 10:11:27,915 | INFO | ICANS dendritic cell DE genes=6648
+2026-12-22 10:11:27,968 | INFO | ICANS B/plasma: no pseudobulk groups
+2026-12-22 10:11:46,221 | INFO | AD CD4 T design=['condition', 'sex', 'age'] continuous=['age'] case=14 control=45
+2026-12-22 10:11:51,604 | INFO | AD CD4 T DE genes=4523
+2026-12-22 10:11:51,652 | INFO | AD CD8 T: too few patients case=1 control=5
+2026-12-22 10:11:53,260 | INFO | AD CD4 TEM design=['condition', 'sex', 'age'] continuous=['age'] case=14 control=45
+2026-12-22 10:11:56,051 | INFO | AD CD4 TEM DE genes=4979
+2026-12-22 10:11:58,563 | INFO | AD CD8 TEM design=['condition', 'sex', 'age'] continuous=['age'] case=14 control=45
+2026-12-22 10:12:01,101 | INFO | AD CD8 TEM DE genes=4472
+2026-12-22 10:12:01,333 | INFO | AD Treg design=['condition', 'sex', 'age'] continuous=['age'] case=11 control=31
+2026-12-22 10:12:03,776 | INFO | AD Treg DE genes=4757
+2026-12-22 10:12:04,054 | INFO | AD NK design=['condition', 'sex', 'age'] continuous=['age'] case=12 control=39
+2026-12-22 10:12:06,515 | INFO | AD NK DE genes=5013
+2026-12-22 10:12:06,924 | INFO | AD classical monocyte design=['condition', 'sex', 'age'] continuous=['age'] case=12 control=35
+2026-12-22 10:12:10,012 | INFO | AD classical monocyte DE genes=6872
+2026-12-22 10:12:11,613 | INFO | AD dendritic cell design=['condition', 'sex', 'age'] continuous=['age'] case=14 control=45
+2026-12-22 10:12:15,114 | INFO | AD dendritic cell DE genes=7665
+2026-12-22 10:12:15,142 | INFO | AD B/plasma: too few patients case=1 control=4
+2026-12-22 10:12:16,548 | INFO | CXCR6pos_vs_CXCR6neg kept patients=['ICANS1', 'ICANS2', 'ICANS3', 'ICANS4', 'ICANS5'] dropped=[]
+2026-12-22 10:12:27,219 | INFO | CXCR6module_high_vs_low kept patients=['ICANS1', 'ICANS2', 'ICANS3', 'ICANS4', 'ICANS5'] dropped=[]
+2026-12-22 10:12:39,366 | INFO | DE step complete

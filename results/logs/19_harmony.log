@@ -1,0 +1,11 @@
+2026-12-23 23:16:44,989 | INFO | ICANS: 8661 cells kept for the merged embedding
+2026-12-23 23:16:48,475 | INFO | AD: 20000 cells kept for the merged embedding
+2026-12-23 23:16:48,550 | INFO | shared genes between deposits: 19443
+2026-12-23 23:16:51,396 | INFO | merged: (28661, 19443)
+2026-12-23 23:18:11,472 | INFO | ICANS: 8661 cells kept for the merged embedding
+2026-12-23 23:18:14,776 | INFO | AD: 20000 cells kept for the merged embedding
+2026-12-23 23:18:14,847 | INFO | shared genes between deposits: 19443
+2026-12-23 23:18:17,964 | INFO | merged: (28661, 19443)
+2026-12-23 23:18:58,260 | INFO | harmony converged in 4 iterations
+2026-12-23 23:19:33,017 | INFO | cross-dataset neighbour fraction: {'before_harmony': 0.088470395310701, 'after_harmony': 0.32616621890373676}
+2026-12-23 23:19:34,912 | INFO | wrote 19_harmony_* and figure_harmony

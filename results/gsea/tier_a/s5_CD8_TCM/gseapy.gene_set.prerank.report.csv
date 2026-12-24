@@ -1,0 +1,2 @@
+Name,Term,ES,NES,NOM p-val,FDR q-val,FWER p-val,Tag %,Gene %,Lead_genes
+prerank,ICANS_CORE,8.488094e-01,1.359560e+00,8.183306e-02,8.183306e-02,5.000000e-02,2/6,7.33%,CKLF;CCR2

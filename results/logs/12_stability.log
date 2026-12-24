@@ -1,0 +1,32 @@
+2026-12-23 22:48:46,336 | INFO | signature under test: ['ADAM19', 'CCR2', 'CD40LG', 'CKLF', 'GPRIN3', 'SNX9', 'GZMA', 'ICOS']
+2026-12-23 22:48:46,341 | INFO | patients: ['ICANS1', 'ICANS2', 'ICANS3', 'ICANS4', 'ICANS5', 'IIH1', 'IIH2', 'IIH3', 'IIH4']
+2026-12-23 22:49:10,205 | INFO | CD4 TEM: 9/9 LOPO runs, 1116 full-cohort FDR genes
+2026-12-23 22:49:31,708 | INFO | CD8 TEM: 9/9 LOPO runs, 1355 full-cohort FDR genes
+2026-12-23 22:49:54,802 | INFO | Treg: 9/9 LOPO runs, 368 full-cohort FDR genes
+2026-12-23 22:50:14,036 | INFO | classical monocyte: 9/9 LOPO runs, 93 full-cohort FDR genes
+2026-12-23 22:50:14,044 | INFO | LOPO disease DE summary:
+                    top100_retained_frac  spearman_log2fc_vs_full  jaccard_sig
+shared_label                                                                  
+CD4 TEM                         0.840000                 0.988348     0.743495
+CD8 TEM                         0.854444                 0.989183     0.722712
+Treg                            0.867778                 0.966555     0.699621
+classical monocyte              0.794444                 0.959956     0.515058
+2026-12-23 22:50:21,103 | INFO | full CXCR6 contrast: 5 patients, 48 FDR genes
+2026-12-23 22:52:03,688 | INFO | bootstrap 10/50 done
+2026-12-23 22:53:03,244 | WARNING | CXCR6 contrast failed for [np.str_('ICANS5'), np.str_('ICANS3'), np.str_('ICANS1'), np.str_('ICANS5'), np.str_('ICANS4')]: [WinError 1450] Insufficient system resources exist to complete the requested service
+2026-12-23 22:53:30,830 | WARNING | CXCR6 contrast failed for [np.str_('ICANS3'), np.str_('ICANS5'), np.str_('ICANS5'), np.str_('ICANS2'), np.str_('ICANS5')]: [WinError 1450] Insufficient system resources exist to complete the requested service
+2026-12-23 22:53:44,981 | INFO | bootstrap 20/50 done
+2026-12-23 22:55:04,229 | INFO | bootstrap 30/50 done
+2026-12-23 22:56:43,640 | INFO | bootstrap 40/50 done
+2026-12-23 22:58:18,158 | INFO | bootstrap 50/50 done
+2026-12-23 22:58:18,169 | INFO | signature gene stability:
+  gene  signature  in_full_cohort_fdr_set  lopo_runs  lopo_retained  lopo_retention_rate  bootstrap_runs  bootstrap_retained  bootstrap_selection_frequency  bootstrap_log2FC_mean  bootstrap_log2FC_ci_low  bootstrap_log2FC_ci_high  bootstrap_frac_same_sign
+  ICOS activation                    True          5              2                  0.4              48                  19                       0.395833               0.512958                 0.284020                  0.693829                  1.000000
+  GZMA       core                    True          5              2                  0.4              48                  28                       0.583333               0.373790                 0.265627                  0.475550                  1.000000
+ADAM19       core                    True          5              2                  0.4              48                  23                       0.479167               0.722209                 0.543379                  0.930389                  1.000000
+  SNX9       core                    True          5              1                  0.2              48                  23                       0.479167               1.071655                 0.745689                  1.387113                  1.000000
+  CKLF       core                    True          5              2                  0.4              48                  21                       0.437500               0.418741                 0.247613                  0.654895                  1.000000
+  CCR2       core                    True          5              2                  0.4              48                  19                       0.395833               0.593030                 0.130168                  0.997721                  0.979167
+GPRIN3       core                    True          5              1                  0.2              48                  19                       0.395833               0.381777                 0.328746                  0.468601                  1.000000
+CD40LG       core                    True          5              3                  0.6              48                  17                       0.354167               0.524754                 0.275181                  0.871621                  1.000000
+2026-12-23 22:58:18,178 | INFO | wrote 12_stability_* tables

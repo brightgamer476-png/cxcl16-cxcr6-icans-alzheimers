@@ -1,0 +1,27 @@
+2026-12-23 23:12:38,554 | INFO | ICANS: 9 patients, 8 cell types
+2026-12-23 23:12:38,555 | INFO | ICANS design: ['intercept', 'condition']
+2026-12-23 23:12:38,572 | INFO | ICANS propeller (asin):
+      shared_label  coefficient  moderated_t   pvalue      fdr  mean_prop_case  mean_prop_control
+                NK    -0.116072    -5.298775 0.000726 0.005809        0.000626           0.017863
+    dendritic cell    -0.151707    -4.292927 0.002632 0.010530        0.012158           0.060217
+              Treg     0.512776     3.804472 0.005190 0.013840        0.374852           0.017069
+           CD8 TEM     0.329656     2.911526 0.019515 0.036180        0.404020           0.139473
+          B/plasma    -0.046757    -2.815691 0.022613 0.036180        0.000252           0.003040
+             CD4 T    -0.428776    -2.379148 0.044564 0.059418        0.004272           0.257053
+           CD4 TEM    -0.373647    -1.979068 0.083119 0.094993        0.146045           0.450058
+classical monocyte    -0.038872    -0.440255 0.671390 0.671390        0.057774           0.055226
+2026-12-23 23:12:41,103 | INFO | AD: 59 patients, 9 cell types
+2026-12-23 23:12:41,106 | INFO | AD design: ['intercept', 'condition', 'age', 'sex']
+2026-12-23 23:12:41,120 | INFO | AD propeller (asin):
+      shared_label  coefficient  moderated_t   pvalue      fdr  mean_prop_case  mean_prop_control
+                NK     0.039876     2.070640 0.042862 0.213563        0.048303           0.032451
+              Treg     0.029213     1.924944 0.059155 0.213563        0.028729           0.021033
+          B/plasma    -0.016861    -1.838051 0.071188 0.213563        0.002569           0.003822
+classical monocyte     0.040352     1.632231 0.108059 0.243134        0.056898           0.038317
+           CD8 TEM    -0.044707    -1.372886 0.175083 0.315149        0.288849           0.325376
+           CD4 TEM    -0.026466    -0.982201 0.330088 0.495132        0.208713           0.235227
+    dendritic cell     0.034507     0.820920 0.415060 0.533648        0.170396           0.146674
+             CD4 T     0.002984     0.120339 0.904631 0.921587        0.192603           0.192740
+             CD8 T     0.001279     0.098865 0.921587 0.921587        0.002941           0.004361
+2026-12-23 23:12:41,153 | INFO | agreement with the previous Mann-Whitney: {'ICANS': {'n_labels_compared': 7, 'spearman_effect_direction': 0.8571428571428573, 'mannwhitney_fdr_hits': 4, 'propeller_fdr_hits': 4}, 'AD': {'n_labels_compared': 9, 'spearman_effect_direction': 0.7999999999999999, 'mannwhitney_fdr_hits': 0, 'propeller_fdr_hits': 0}}
+2026-12-23 23:12:41,853 | INFO | wrote 17_abundance_* tables and figure_abundance

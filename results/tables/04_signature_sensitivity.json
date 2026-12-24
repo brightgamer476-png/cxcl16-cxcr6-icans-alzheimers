@@ -1,0 +1,27 @@
+{
+  "core_count": [
+    "ADAM19",
+    "CCR2",
+    "CD40LG",
+    "CKLF",
+    "GPRIN3",
+    "SNX9",
+    "GZMA"
+  ],
+  "core_module": [
+    "ITGAE",
+    "RGS1",
+    "ITGA1",
+    "CCR5",
+    "CXCR3",
+    "ZNF683"
+  ],
+  "activation_count": [
+    "ICOS"
+  ],
+  "activation_module": [
+    "CD69"
+  ],
+  "core_jaccard": 0.0,
+  "disagree": true
+}

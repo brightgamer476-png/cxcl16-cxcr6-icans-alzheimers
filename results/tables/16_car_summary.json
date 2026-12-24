@@ -1,0 +1,393 @@
+{
+  "correction": "an earlier run recorded 'the public ICANS matrix has no CAR transcript'; that was a feature-name lookup miss, not a property of the deposit",
+  "car_features": [
+    "msgv_fmc63_28z",
+    "pELPs_19_BBz"
+  ],
+  "n_car_pos_cells": 1948,
+  "pct_car_pos_cells": 22.491629142131394,
+  "car_by_celltype": [
+    {
+      "condition": "ICANS",
+      "shared_label": "B/plasma",
+      "n_cells": 2,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "CD4 T",
+      "n_cells": 22,
+      "n_car_pos": 3,
+      "mean_car": 0.23520073294639587,
+      "pct_car_pos": 13.636363636363637
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "CD4 TEM",
+      "n_cells": 627,
+      "n_car_pos": 191,
+      "mean_car": 0.5265480279922485,
+      "pct_car_pos": 30.462519936204146
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "CD8 TEM",
+      "n_cells": 1861,
+      "n_car_pos": 583,
+      "mean_car": 0.5131481289863586,
+      "pct_car_pos": 31.327243417517465
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "NK",
+      "n_cells": 6,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "Treg",
+      "n_cells": 1708,
+      "n_car_pos": 1079,
+      "mean_car": 1.033905267715454,
+      "pct_car_pos": 63.17330210772834
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "classical monocyte",
+      "n_cells": 416,
+      "n_car_pos": 20,
+      "mean_car": 0.08075613528490067,
+      "pct_car_pos": 4.8076923076923075
+    },
+    {
+      "condition": "ICANS",
+      "shared_label": "dendritic cell",
+      "n_cells": 74,
+      "n_car_pos": 1,
+      "mean_car": 0.015070502646267414,
+      "pct_car_pos": 1.3513513513513513
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "B/plasma",
+      "n_cells": 10,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "CD4 T",
+      "n_cells": 421,
+      "n_car_pos": 4,
+      "mean_car": 0.014640606939792633,
+      "pct_car_pos": 0.9501187648456056
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "CD4 TEM",
+      "n_cells": 1930,
+      "n_car_pos": 24,
+      "mean_car": 0.016301443800330162,
+      "pct_car_pos": 1.2435233160621761
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "CD8 TEM",
+      "n_cells": 612,
+      "n_car_pos": 7,
+      "mean_car": 0.01457467582076788,
+      "pct_car_pos": 1.1437908496732025
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "NK",
+      "n_cells": 68,
+      "n_car_pos": 1,
+      "mean_car": 0.01732502318918705,
+      "pct_car_pos": 1.4705882352941178
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "Treg",
+      "n_cells": 73,
+      "n_car_pos": 1,
+      "mean_car": 0.022144045680761337,
+      "pct_car_pos": 1.36986301369863
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "classical monocyte",
+      "n_cells": 200,
+      "n_car_pos": 3,
+      "mean_car": 0.010282023809850216,
+      "pct_car_pos": 1.5
+    },
+    {
+      "condition": "IIH",
+      "shared_label": "dendritic cell",
+      "n_cells": 199,
+      "n_car_pos": 8,
+      "mean_car": 0.02725405991077423,
+      "pct_car_pos": 4.0201005025125625
+    },
+    {
+      "condition": "post-ICANS",
+      "shared_label": "CD4 TEM",
+      "n_cells": 27,
+      "n_car_pos": 6,
+      "mean_car": 0.4972538352012634,
+      "pct_car_pos": 22.22222222222222
+    },
+    {
+      "condition": "post-ICANS",
+      "shared_label": "CD8 TEM",
+      "n_cells": 64,
+      "n_car_pos": 13,
+      "mean_car": 0.49768704175949097,
+      "pct_car_pos": 20.3125
+    },
+    {
+      "condition": "post-ICANS",
+      "shared_label": "Treg",
+      "n_cells": 14,
+      "n_car_pos": 4,
+      "mean_car": 0.7037853598594666,
+      "pct_car_pos": 28.571428571428573
+    },
+    {
+      "condition": "post-ICANS",
+      "shared_label": "classical monocyte",
+      "n_cells": 265,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "post-ICANS",
+      "shared_label": "dendritic cell",
+      "n_cells": 22,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "pre-ICANS",
+      "shared_label": "CD4 T",
+      "n_cells": 1,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "pre-ICANS",
+      "shared_label": "CD4 TEM",
+      "n_cells": 11,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "pre-ICANS",
+      "shared_label": "CD8 TEM",
+      "n_cells": 15,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "pre-ICANS",
+      "shared_label": "Treg",
+      "n_cells": 4,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "condition": "pre-ICANS",
+      "shared_label": "classical monocyte",
+      "n_cells": 9,
+      "n_car_pos": 0,
+      "mean_car": 0.0,
+      "pct_car_pos": 0.0
+    }
+  ],
+  "car_by_patient": [
+    {
+      "patient_id": "ICANS1",
+      "condition": "ICANS",
+      "timepoint": "onset",
+      "n_cells": 31,
+      "n_car_pos": 18,
+      "pct_car_pos": 58.064516129032256
+    },
+    {
+      "patient_id": "ICANS1",
+      "condition": "post-ICANS",
+      "timepoint": "remission",
+      "n_cells": 392,
+      "n_car_pos": 23,
+      "pct_car_pos": 5.86734693877551
+    },
+    {
+      "patient_id": "ICANS1",
+      "condition": "pre-ICANS",
+      "timepoint": "pre",
+      "n_cells": 40,
+      "n_car_pos": 0,
+      "pct_car_pos": 0.0
+    },
+    {
+      "patient_id": "ICANS2",
+      "condition": "ICANS",
+      "timepoint": "onset",
+      "n_cells": 2002,
+      "n_car_pos": 930,
+      "pct_car_pos": 46.45354645354645
+    },
+    {
+      "patient_id": "ICANS3",
+      "condition": "ICANS",
+      "timepoint": "onset",
+      "n_cells": 603,
+      "n_car_pos": 358,
+      "pct_car_pos": 59.3698175787728
+    },
+    {
+      "patient_id": "ICANS4",
+      "condition": "ICANS",
+      "timepoint": "onset",
+      "n_cells": 495,
+      "n_car_pos": 143,
+      "pct_car_pos": 28.88888888888889
+    },
+    {
+      "patient_id": "ICANS5",
+      "condition": "ICANS",
+      "timepoint": "onset",
+      "n_cells": 1585,
+      "n_car_pos": 428,
+      "pct_car_pos": 27.00315457413249
+    },
+    {
+      "patient_id": "IIH1",
+      "condition": "IIH",
+      "timepoint": "control",
+      "n_cells": 1319,
+      "n_car_pos": 16,
+      "pct_car_pos": 1.2130401819560273
+    },
+    {
+      "patient_id": "IIH2",
+      "condition": "IIH",
+      "timepoint": "control",
+      "n_cells": 1117,
+      "n_car_pos": 15,
+      "pct_car_pos": 1.3428827215756491
+    },
+    {
+      "patient_id": "IIH3",
+      "condition": "IIH",
+      "timepoint": "control",
+      "n_cells": 848,
+      "n_car_pos": 17,
+      "pct_car_pos": 2.0047169811320753
+    },
+    {
+      "patient_id": "IIH4",
+      "condition": "IIH",
+      "timepoint": "control",
+      "n_cells": 229,
+      "n_car_pos": 0,
+      "pct_car_pos": 0.0
+    }
+  ],
+  "cxcr6_vs_car": {
+    "pct_car_in_cxcr6pos_cells": 51.12,
+    "pct_car_in_cxcr6neg_cells": 33.64377182770664,
+    "fisher_odds_ratio": 2.062702812905272,
+    "fisher_p_cell_level": 1.8185251083699354e-29,
+    "patient_level_wilcoxon_p": 0.125,
+    "n_patients": 4,
+    "caveat": "cell-level Fisher is anti-conservative; the patient-level test is primary"
+  },
+  "signature_dependence": [
+    {
+      "signature": "count_core",
+      "n_genes": 7,
+      "n_patients_paired": 5,
+      "n_patients_higher_in_car_pos": 5,
+      "direction_consistent": true,
+      "min_attainable_p_at_this_n": 0.0625,
+      "mean_car_pos": 0.4402474319732064,
+      "mean_car_neg": 0.27831159906987485,
+      "patient_delta_carpos_minus_carneg": 0.14370881620601508,
+      "patient_wilcoxon_p": 0.0625,
+      "cell_level_mannwhitney_p": 7.453909044119362e-58,
+      "cohens_d_cell_level": 0.5047650962127775,
+      "patient_fdr": 0.125,
+      "car_dependence": "CAR-linked"
+    },
+    {
+      "signature": "count_activation",
+      "n_genes": 1,
+      "n_patients_paired": 5,
+      "n_patients_higher_in_car_pos": 5,
+      "direction_consistent": true,
+      "min_attainable_p_at_this_n": 0.0625,
+      "mean_car_pos": -0.34214421753611035,
+      "mean_car_neg": -0.4472562232035686,
+      "patient_delta_carpos_minus_carneg": 0.10912728298651006,
+      "patient_wilcoxon_p": 0.0625,
+      "cell_level_mannwhitney_p": 0.022467288482114506,
+      "cohens_d_cell_level": 0.1496116385880843,
+      "patient_fdr": 0.125,
+      "car_dependence": "ambiguous"
+    },
+    {
+      "signature": "module_core",
+      "n_genes": 6,
+      "n_patients_paired": 5,
+      "n_patients_higher_in_car_pos": 2,
+      "direction_consistent": false,
+      "min_attainable_p_at_this_n": 0.0625,
+      "mean_car_pos": -0.036787509366484554,
+      "mean_car_neg": -0.022887332767643497,
+      "patient_delta_carpos_minus_carneg": -0.00963179219379956,
+      "patient_wilcoxon_p": 1.0,
+      "cell_level_mannwhitney_p": 0.22207794527512204,
+      "cohens_d_cell_level": -0.05578593105453212,
+      "patient_fdr": 1.0,
+      "car_dependence": "CAR-independent"
+    },
+    {
+      "signature": "module_activation",
+      "n_genes": 1,
+      "n_patients_paired": 5,
+      "n_patients_higher_in_car_pos": 3,
+      "direction_consistent": false,
+      "min_attainable_p_at_this_n": 0.0625,
+      "mean_car_pos": -0.30243418568167196,
+      "mean_car_neg": -0.32793805557423783,
+      "patient_delta_carpos_minus_carneg": 0.02169324959013915,
+      "patient_wilcoxon_p": 0.4375,
+      "cell_level_mannwhitney_p": 0.19209196020701658,
+      "cohens_d_cell_level": 0.03332787627302431,
+      "patient_fdr": 0.5833333333333334,
+      "car_dependence": "CAR-independent"
+    }
+  ],
+  "decision_3_core_is_car_independent": false,
+  "car_clean_core_signatures": [
+    "module_core"
+  ],
+  "car_linked_core_signatures": [
+    "count_core"
+  ],
+  "power_note": "5 paired patients: the smallest attainable two-sided Wilcoxon p is 0.0625, so no test here can be FDR-significant. CAR-dependence is judged on Cohen's d and on whether every patient moves the same way.",
+  "verdict": "CAR construct features are present in GSE269379 (msgv_fmc63_28z, pELPs_19_BBz) and mark 1948 cells (22.5%), rising to 63% in some ICANS T-cell types against ~1% in IIH. count_core: Cohen's d=0.50 at cell level, 5/5 patients higher in CAR+ cells, patient p=0.0625 (floor 0.0625 at this n) -> CAR-linked module_core: Cohen's d=-0.06 at cell level, 2/5 patients higher in CAR+ cells, patient p=1 (floor 0.0625 at this n) -> CAR-independent Decision 3 is only partly satisfied: count_core tracks the CAR and its transfer to AD is confounded; module_core does not and is the CAR-clean signature to transfer. With 5 paired patients no Wilcoxon test here can reach FDR < 0.05, so this rests on effect size and direction, not significance."
+}

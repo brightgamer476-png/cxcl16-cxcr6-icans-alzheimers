@@ -1,0 +1,236 @@
+{
+  "ad_source": "Piehl et al. 2022 supplementary table S6 (Olink PEA and SomaScan)",
+  "ad_measure": "partial correlation of CSF CXCL16 with each marker, adjusting for age and gender",
+  "n_correlations_parsed": 20,
+  "groups": [
+    "AD",
+    "HC",
+    "MCI",
+    "MCI-AD"
+  ],
+  "markers": [
+    "Ab40",
+    "Ab42",
+    "GFAP",
+    "NEFL",
+    "NFL",
+    "UCHL1",
+    "pTau181"
+  ],
+  "neurodegeneration_marker_tests": 11,
+  "positive_and_significant": 6,
+  "positive_direction": 8,
+  "icans_published": {
+    "assay": "ELISA on CSF",
+    "finding": "CSF CXCL16 increased with ICANS grade (grade 1 to grade 4)",
+    "contrast_marker": "IL-6 did not track ICANS severity in the same way",
+    "source": "Lu et al. 2025, Genome Medicine, PMC12210444",
+    "note": "quoted from the paper, not recomputed here"
+  },
+  "verdict": "CSF CXCL16 protein is positively correlated with neurodegeneration markers in 6 of 11 CXCL16-vs-marker tests across both platforms and all groups (age- and gender-adjusted partial correlations, Piehl et al. S6); 8 of 11 are positive in direction. On the ICANS side Lu et al. report CSF CXCL16 rising with ICANS grade by ELISA. The two cannot be pooled: different assays, units and cohorts. What replicates is the direction, not an effect size.",
+  "primary_block": "Olink; the SomaScan sheet stores several matrices with the numbers run together without separators, so its p-values could not be parsed and only its correlation coefficients are reported",
+  "n_missing_p_values": 2,
+  "limitation": "ELISA, Olink PEA and SomaScan are different assays on different cohorts; only the direction of association is comparable, never the magnitude.",
+  "correlations": [
+    {
+      "platform": "Olink",
+      "group": "AD",
+      "marker": "Ab40",
+      "partial_r": -0.0131831,
+      "p_value": 0.956009,
+      "direction": "negative",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "AD",
+      "marker": "Ab42",
+      "partial_r": -0.2892751723,
+      "p_value": 0.2160732,
+      "direction": "negative",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "AD",
+      "marker": "GFAP",
+      "partial_r": -0.1986684,
+      "p_value": 0.401087,
+      "direction": "negative",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "AD",
+      "marker": "NFL",
+      "partial_r": -0.06345186,
+      "p_value": 0.790423,
+      "direction": "negative",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "AD",
+      "marker": "UCHL1",
+      "partial_r": -0.50967493,
+      "p_value": 0.0216989,
+      "direction": "negative",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "AD",
+      "marker": "pTau181",
+      "partial_r": -0.0102627,
+      "p_value": 0.9657479,
+      "direction": "negative",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "HC",
+      "marker": "Ab40",
+      "partial_r": 0.32443539,
+      "p_value": 0.004246251,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "HC",
+      "marker": "Ab42",
+      "partial_r": 0.2095333,
+      "p_value": 0.06927554,
+      "direction": "positive",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "HC",
+      "marker": "GFAP",
+      "partial_r": 0.2945168,
+      "p_value": 0.009807622,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "HC",
+      "marker": "NFL",
+      "partial_r": 0.3460962,
+      "p_value": 0.0021954613,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "HC",
+      "marker": "UCHL1",
+      "partial_r": 0.2759428,
+      "p_value": 0.01583091,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "HC",
+      "marker": "pTau181",
+      "partial_r": 0.2017739,
+      "p_value": 0.08048169,
+      "direction": "positive",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "MCI-AD",
+      "marker": "Ab40",
+      "partial_r": 0.27910314,
+      "p_value": 0.1673464,
+      "direction": "positive",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "MCI-AD",
+      "marker": "Ab42",
+      "partial_r": -0.1198598,
+      "p_value": 0.5597461,
+      "direction": "negative",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "MCI-AD",
+      "marker": "GFAP",
+      "partial_r": 0.6013592,
+      "p_value": 0.001156531,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "MCI-AD",
+      "marker": "NFL",
+      "partial_r": 0.6466279,
+      "p_value": 0.000357843,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "MCI-AD",
+      "marker": "UCHL1",
+      "partial_r": 0.5341821,
+      "p_value": 0.004939084,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Olink",
+      "group": "MCI-AD",
+      "marker": "pTau181",
+      "partial_r": 0.45990955,
+      "p_value": 0.01808136,
+      "direction": "positive",
+      "significant_p05": true,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Somalogic",
+      "group": "AD",
+      "marker": "NEFL",
+      "partial_r": 0.6428086,
+      "p_value": NaN,
+      "direction": "positive",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    },
+    {
+      "platform": "Somalogic",
+      "group": "MCI",
+      "marker": "NEFL",
+      "partial_r": 0.4883251,
+      "p_value": NaN,
+      "direction": "positive",
+      "significant_p05": false,
+      "adjusted_for": "age and gender (partial correlation, Piehl et al. S6)"
+    }
+  ]
+}

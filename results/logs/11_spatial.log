@@ -1,0 +1,68 @@
+2026-12-23 22:43:19,272 | INFO | reading matrix (15.9M nonzeros, this takes a minute)
+2026-12-23 22:43:21,338 | INFO | matrix (302297, 18085)
+2026-12-23 22:43:22,645 | INFO | dropped 3 duplicate gene symbols
+2026-12-23 22:43:22,664 | INFO | bins: 302297 total, 302297 in tissue, 246200 with >=10 counts
+2026-12-23 22:43:23,102 | INFO | CXCL16+ bins: 939 (0.38%), CXCR6+ bins: 14 (0.01%)
+2026-12-23 22:43:23,260 | INFO | co-localisation:
+     x             y  spearman_rho            p  n_bins
+CXCL16 myeloid_score      0.022735 1.604144e-29  246200
+CXCL16   tcell_score      0.006967 5.467934e-04  246200
+CXCL16 choroid_score     -0.002910 1.488146e-01  246200
+ CXCR6   tcell_score      0.014958 1.150093e-13  246200
+ CXCR6 myeloid_score      0.001158 5.655014e-01  246200
+ CXCR6        CXCL16     -0.000467 8.169095e-01  246200
+2026-12-23 22:43:23,447 | INFO | building 24-nearest-neighbour graph over 246200 bins
+2026-12-23 22:43:28,769 | INFO | adjacency: rho=-0.001 (p=0.6915), delta=-0.0079 (p=0.7114)
+2026-12-23 22:43:39,979 | INFO | wrote 11_spatial_* tables and figure_spatial
+2026-12-23 22:45:42,948 | INFO | reading matrix (15.9M nonzeros, this takes a minute)
+2026-12-23 22:45:44,740 | INFO | matrix (302297, 18085)
+2026-12-23 22:45:45,406 | INFO | dropped 3 duplicate gene symbols
+2026-12-23 22:45:45,486 | INFO | in-tissue 8 um bins: 302297
+2026-12-23 22:45:45,993 | INFO |   8 um: 291208 bins, median    44 counts, CXCL16+   960 (0.33%), CXCR6+   14 (0.00%)
+2026-12-23 22:46:00,920 | INFO |  16 um:  79306 bins, median   166 counts, CXCL16+   943 (1.19%), CXCR6+   14 (0.02%)
+2026-12-23 22:46:05,118 | INFO |  32 um:  22077 bins, median   609 counts, CXCL16+   905 (4.10%), CXCR6+   14 (0.06%)
+2026-12-23 22:46:07,002 | INFO |  64 um:   6517 bins, median  2043 counts, CXCL16+   814 (12.49%), CXCR6+   14 (0.21%)
+2026-12-23 22:46:08,150 | INFO | 128 um:   2011 bins, median  6083 counts, CXCL16+   590 (29.34%), CXCR6+   14 (0.70%)
+2026-12-23 22:46:08,468 | INFO | co-localisation (primary scale 64 um):
+ bin_um      x             y  spearman_rho            p  n_bins
+     64 CXCL16 myeloid_score      0.247056 3.190298e-91    6517
+     64 CXCL16   tcell_score      0.114594 1.698600e-20    6517
+     64 CXCL16 choroid_score     -0.067042 6.052046e-08    6517
+     64  CXCR6   tcell_score      0.021822 7.814882e-02    6517
+     64  CXCR6 myeloid_score      0.025225 4.171717e-02    6517
+     64  CXCR6        CXCL16      0.021365 8.459455e-02    6517
+2026-12-23 22:46:08,469 | INFO | adjacency:
+ bin_um  n_bins  n_CXCR6_pos_bins  spearman_cxcr6_vs_neighbour_cxcl16  permutation_p_rho  mean_neighbour_CXCL16_CXCR6pos  mean_neighbour_CXCL16_CXCR6neg    delta  permutation_p_delta  n_permutations  testable
+      8  291208                14                            0.001938           0.279441                        0.028837                        0.015346 0.013491             0.263473             500      True
+     16   79306                14                            0.002395           0.542914                        0.056937                        0.040877 0.016060             0.273453             500      True
+     32   22077                14                            0.006825           0.295409                        0.112962                        0.093960 0.019002             0.355289             500      True
+     64    6517                14                            0.009625           0.439122                        0.180344                        0.168536 0.011808             0.391218             500      True
+    128    2011                14                            0.068738           0.001996                        0.371950                        0.232176 0.139774             0.015968             500      True
+2026-12-23 22:46:10,492 | INFO | wrote 11_spatial_* tables and figure_spatial
+2026-12-23 22:48:11,320 | INFO | reading matrix (15.9M nonzeros, this takes a minute)
+2026-12-23 22:48:13,009 | INFO | matrix (302297, 18085)
+2026-12-23 22:48:13,546 | INFO | dropped 3 duplicate gene symbols
+2026-12-23 22:48:13,601 | INFO | in-tissue 8 um bins: 302297
+2026-12-23 22:48:14,044 | INFO |   8 um: 291208 bins, median    44 counts, CXCL16+   960 (0.33%), CXCR6+   14 (0.00%)
+2026-12-23 22:48:28,741 | INFO |  16 um:  79306 bins, median   166 counts, CXCL16+   943 (1.19%), CXCR6+   14 (0.02%)
+2026-12-23 22:48:33,169 | INFO |  32 um:  22077 bins, median   609 counts, CXCL16+   905 (4.10%), CXCR6+   14 (0.06%)
+2026-12-23 22:48:34,995 | INFO |  64 um:   6517 bins, median  2043 counts, CXCL16+   814 (12.49%), CXCR6+   14 (0.21%)
+2026-12-23 22:48:36,088 | INFO | 128 um:   2011 bins, median  6083 counts, CXCL16+   590 (29.34%), CXCR6+   14 (0.70%)
+2026-12-23 22:48:36,398 | INFO | co-localisation (primary scale 64 um):
+ bin_um      x             y  spearman_rho            p  n_bins
+     64 CXCL16 myeloid_score      0.247056 3.190298e-91    6517
+     64 CXCL16   tcell_score      0.114594 1.698600e-20    6517
+     64 CXCL16 choroid_score     -0.067042 6.052046e-08    6517
+     64  CXCR6   tcell_score      0.021822 7.814882e-02    6517
+     64  CXCR6 myeloid_score      0.025225 4.171717e-02    6517
+     64  CXCR6        CXCL16      0.021365 8.459455e-02    6517
+2026-12-23 22:48:36,400 | INFO | adjacency:
+ bin_um  n_bins  n_CXCR6_pos_bins  spearman_cxcr6_vs_neighbour_cxcl16  permutation_p_rho  mean_neighbour_CXCL16_CXCR6pos  mean_neighbour_CXCL16_CXCR6neg    delta  permutation_p_delta  n_permutations  testable
+      8  291208                14                            0.001938           0.279441                        0.028837                        0.015346 0.013491             0.263473             500      True
+     16   79306                14                            0.002395           0.542914                        0.056937                        0.040877 0.016060             0.273453             500      True
+     32   22077                14                            0.006825           0.295409                        0.112962                        0.093960 0.019002             0.355289             500      True
+     64    6517                14                            0.009625           0.439122                        0.180344                        0.168536 0.011808             0.391218             500      True
+    128    2011                14                            0.068738           0.001996                        0.371950                        0.232176 0.139774             0.015968             500      True
+2026-12-23 22:48:36,405 | INFO | ADJACENCY VERDICT: NOT TESTABLE in this deposit. CXCR6 is detected in only 14 bins at every scale, i.e. the section carries ~14 CXCR6 UMIs in total, so the CXCL16-next-to-CXCR6 adjacency reported by Lu et al. cannot be confirmed or refuted here. A nominal signal appears only at 128 um, which is not consistent across scales and rests on those same few bins.
+2026-12-23 22:48:36,405 | INFO | CHOROID VERDICT: CXCL16 is NOT enriched in the choroid-plexus module in this section (mean 0.130 in TTR/FOLR1-high bins vs 0.176 elsewhere, one-sided p=0.457). The guide expected choroid-plexus localisation; this single deposited section does not show it, while the myeloid association is strong.
+2026-12-23 22:48:38,397 | INFO | wrote 11_spatial_* tables and figure_spatial

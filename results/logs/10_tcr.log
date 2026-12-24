@@ -1,0 +1,86 @@
+2026-12-23 22:41:09,447 | INFO | GSM8314112_IIH_pool_TCR.csv.gz: 6202 productive TRA/TRB contigs, 3209 barcodes
+2026-12-23 22:41:09,452 | INFO | GSM8314114_ICANS1-1_TCR.csv.gz: 68 productive TRA/TRB contigs, 36 barcodes
+2026-12-23 22:41:09,457 | INFO | GSM8314115_ICANS1-2_TCR.csv.gz: 282 productive TRA/TRB contigs, 143 barcodes
+2026-12-23 22:41:09,462 | INFO | GSM8314116_ICANS1-3_TCR.csv.gz: 226 productive TRA/TRB contigs, 141 barcodes
+2026-12-23 22:41:09,483 | INFO | GSM8314117_ICANS2_TCR.csv.gz: 5492 productive TRA/TRB contigs, 2704 barcodes
+2026-12-23 22:41:09,492 | INFO | GSM8314118_ICANS3_TCR.csv.gz: 1535 productive TRA/TRB contigs, 768 barcodes
+2026-12-23 22:41:09,499 | INFO | GSM8314119_ICANS4_TCR.csv.gz: 840 productive TRA/TRB contigs, 463 barcodes
+2026-12-23 22:41:09,514 | INFO | GSM8314120_ICANS5_TCR.csv.gz: 3694 productive TRA/TRB contigs, 2530 barcodes
+2026-12-23 22:41:09,580 | INFO | barcodes with a TCR: 9994
+2026-12-23 22:41:09,823 | INFO | cells matched to a TCR: 6544 / 8661 (75.6%)
+2026-12-23 22:41:09,828 | INFO | T-lineage cells: 7390, with TCR: 6493 (87.9%)
+2026-12-23 22:41:09,893 | INFO | per-sample repertoire table:
+sample_id patient_id  condition timepoint  n_T_cells  pct_T_cells_with_tcr  n_cells_with_tcr  n_clonotypes        chao1  shannon  normalised_shannon_evenness  clonality_1_minus_evenness  inverse_simpson  pct_cells_in_expanded_clones  pct_cells_in_large_clones  max_clone_size
+   ICANS1     ICANS1      ICANS     onset        167             17.365269                29            29   435.000000 3.367296                     1.000000                4.440892e-16        29.000000                      0.000000                   0.000000               1
+   ICANS2     ICANS2      ICANS     onset       1903             95.165528              1811          1480 20422.156863 6.985024                     0.956879                4.312081e-02       317.464040                     23.246825                  12.313639              71
+   ICANS3     ICANS3      ICANS     onset        584             95.376712               557           539 23859.083333 6.266542                     0.996316                3.684425e-03       497.991974                      5.026930                   1.077199               6
+   ICANS4     ICANS4      ICANS     onset        471             88.535032               417           413 84668.000000 6.017279                     0.998976                1.024122e-03       405.335664                      1.438849                   0.000000               3
+   ICANS5     ICANS5      ICANS     onset       1229             72.660700               893           731  9395.000000 6.357171                     0.964024                3.597627e-02       297.666667                     23.404255                  13.101904              27
+     IIH1       IIH1        IIH   control       1189             94.196804              1120          1004  9538.205882 6.843167                     0.990078                9.922238e-03       809.290323                     16.696429                   3.035714               8
+     IIH2       IIH2        IIH   control        924             94.913420               877           815  9092.555556 6.655714                     0.992918                7.082381e-03       684.887801                     11.972634                   2.052452               9
+     IIH3       IIH3        IIH   control        723             95.435685               690           594  5617.350000 6.258081                     0.979834                2.016602e-02       371.953125                     20.434783                   7.101449              13
+   ICANS1     ICANS1 post-ICANS remission        167             42.514970                71            71  2556.000000 4.262680                     1.000000               -2.220446e-16        71.000000                      0.000000                   0.000000               1
+   ICANS1     ICANS1  pre-ICANS       pre        167             16.766467                28            26   326.000000 3.214496                     0.986618                1.338220e-02        23.058824                     10.714286                   0.000000               3
+2026-12-23 22:41:09,935 | INFO | onset vs control:
+                      metric  n_onset  n_control   onset_mean  control_mean  onset_median  control_median  delta_onset_minus_control  mannwhitney_u        p      fdr
+                       chao1        5          3 27755.848039   8082.703813  20422.156863     9092.555556               19673.144227           11.0 0.392857 0.785714
+                     shannon        5          3     5.798662      6.585654      6.266542        6.655714                  -0.786992            5.0 0.571429 0.785714
+ normalised_shannon_evenness        5          3     0.983239      0.987610      0.996316        0.990078                  -0.004371            9.0 0.785714 0.785714
+  clonality_1_minus_evenness        5          3     0.016761      0.012390      0.003684        0.009922                   0.004371            6.0 0.785714 0.785714
+             inverse_simpson        5          3   309.491669    622.043749    317.464040      684.887801                -312.552080            2.0 0.142857 0.785714
+pct_cells_in_expanded_clones        5          3    10.623372     16.367948      5.026930       16.696429                  -5.744577            6.0 0.785714 0.785714
+   pct_cells_in_large_clones        5          3     5.298548      4.063205      1.077199        3.035714                   1.235343            6.0 0.764228 0.785714
+                n_clonotypes        5          3   638.400000    804.333333    539.000000      815.000000                -165.933333            4.0 0.392857 0.785714
+              max_clone_size        5          3    21.600000     10.000000      6.000000        9.000000                  11.600000            6.0 0.785714 0.785714
+2026-12-23 22:41:09,943 | INFO | patient ICANS1 dropped from paired CXCR6 TCR test (pos=22 neg=7)
+2026-12-23 22:41:09,973 | INFO | CXCR6+ vs CXCR6- paired TCR tests:
+                      metric  n_patients  cxcr6_pos_mean  cxcr6_neg_mean  delta_pos_minus_neg  wilcoxon_stat     p
+pct_cells_in_expanded_clones           4        6.886062       19.779879           -12.893817            0.0 0.125
+  clonality_1_minus_evenness           4        0.007138        0.034264            -0.027126            0.0 0.125
+                       chao1           4    16380.693109    11569.652098          4811.041011            4.0 0.875
+                     shannon           4        6.020357        5.266396             0.753961            1.0 0.250
+             inverse_simpson           4      397.047363      134.841120           262.206243            1.0 0.250
+2026-12-23 22:41:09,988 | INFO | wrote 10_tcr_* tables
+2026-12-23 23:12:33,049 | INFO | GSM8314112_IIH_pool_TCR.csv.gz: 6202 productive TRA/TRB contigs, 3209 barcodes
+2026-12-23 23:12:33,059 | INFO | GSM8314114_ICANS1-1_TCR.csv.gz: 68 productive TRA/TRB contigs, 36 barcodes
+2026-12-23 23:12:33,069 | INFO | GSM8314115_ICANS1-2_TCR.csv.gz: 282 productive TRA/TRB contigs, 143 barcodes
+2026-12-23 23:12:33,079 | INFO | GSM8314116_ICANS1-3_TCR.csv.gz: 226 productive TRA/TRB contigs, 141 barcodes
+2026-12-23 23:12:33,107 | INFO | GSM8314117_ICANS2_TCR.csv.gz: 5492 productive TRA/TRB contigs, 2704 barcodes
+2026-12-23 23:12:33,121 | INFO | GSM8314118_ICANS3_TCR.csv.gz: 1535 productive TRA/TRB contigs, 768 barcodes
+2026-12-23 23:12:33,133 | INFO | GSM8314119_ICANS4_TCR.csv.gz: 840 productive TRA/TRB contigs, 463 barcodes
+2026-12-23 23:12:33,153 | INFO | GSM8314120_ICANS5_TCR.csv.gz: 3694 productive TRA/TRB contigs, 2530 barcodes
+2026-12-23 23:12:33,211 | INFO | barcodes with a TCR: 9994
+2026-12-23 23:12:33,446 | INFO | cells matched to a TCR: 6544 / 8661 (75.6%)
+2026-12-23 23:12:33,449 | INFO | T-lineage cells: 7390, with TCR: 6493 (87.9%)
+2026-12-23 23:12:33,512 | INFO | per-sample repertoire table:
+sample_id patient_id  condition timepoint  n_T_cells  pct_T_cells_with_tcr  n_cells_with_tcr  n_clonotypes        chao1  shannon  normalised_shannon_evenness  clonality_1_minus_evenness  inverse_simpson  pct_cells_in_expanded_clones  pct_cells_in_large_clones  max_clone_size
+   ICANS1     ICANS1      ICANS     onset        167             17.365269                29            29   435.000000 3.367296                     1.000000                4.440892e-16        29.000000                      0.000000                   0.000000               1
+   ICANS2     ICANS2      ICANS     onset       1903             95.165528              1811          1480 20422.156863 6.985024                     0.956879                4.312081e-02       317.464040                     23.246825                  12.313639              71
+   ICANS3     ICANS3      ICANS     onset        584             95.376712               557           539 23859.083333 6.266542                     0.996316                3.684425e-03       497.991974                      5.026930                   1.077199               6
+   ICANS4     ICANS4      ICANS     onset        471             88.535032               417           413 84668.000000 6.017279                     0.998976                1.024122e-03       405.335664                      1.438849                   0.000000               3
+   ICANS5     ICANS5      ICANS     onset       1229             72.660700               893           731  9395.000000 6.357171                     0.964024                3.597627e-02       297.666667                     23.404255                  13.101904              27
+     IIH1       IIH1        IIH   control       1189             94.196804              1120          1004  9538.205882 6.843167                     0.990078                9.922238e-03       809.290323                     16.696429                   3.035714               8
+     IIH2       IIH2        IIH   control        924             94.913420               877           815  9092.555556 6.655714                     0.992918                7.082381e-03       684.887801                     11.972634                   2.052452               9
+     IIH3       IIH3        IIH   control        723             95.435685               690           594  5617.350000 6.258081                     0.979834                2.016602e-02       371.953125                     20.434783                   7.101449              13
+   ICANS1     ICANS1 post-ICANS remission        167             42.514970                71            71  2556.000000 4.262680                     1.000000               -2.220446e-16        71.000000                      0.000000                   0.000000               1
+   ICANS1     ICANS1  pre-ICANS       pre        167             16.766467                28            26   326.000000 3.214496                     0.986618                1.338220e-02        23.058824                     10.714286                   0.000000               3
+2026-12-23 23:12:33,553 | INFO | onset vs control:
+                      metric  n_onset  n_control   onset_mean  control_mean  onset_median  control_median  delta_onset_minus_control  mannwhitney_u        p      fdr
+                       chao1        5          3 27755.848039   8082.703813  20422.156863     9092.555556               19673.144227           11.0 0.392857 0.785714
+                     shannon        5          3     5.798662      6.585654      6.266542        6.655714                  -0.786992            5.0 0.571429 0.785714
+ normalised_shannon_evenness        5          3     0.983239      0.987610      0.996316        0.990078                  -0.004371            9.0 0.785714 0.785714
+  clonality_1_minus_evenness        5          3     0.016761      0.012390      0.003684        0.009922                   0.004371            6.0 0.785714 0.785714
+             inverse_simpson        5          3   309.491669    622.043749    317.464040      684.887801                -312.552080            2.0 0.142857 0.785714
+pct_cells_in_expanded_clones        5          3    10.623372     16.367948      5.026930       16.696429                  -5.744577            6.0 0.785714 0.785714
+   pct_cells_in_large_clones        5          3     5.298548      4.063205      1.077199        3.035714                   1.235343            6.0 0.764228 0.785714
+                n_clonotypes        5          3   638.400000    804.333333    539.000000      815.000000                -165.933333            4.0 0.392857 0.785714
+              max_clone_size        5          3    21.600000     10.000000      6.000000        9.000000                  11.600000            6.0 0.785714 0.785714
+2026-12-23 23:12:33,562 | INFO | patient ICANS1 dropped from paired CXCR6 TCR test (pos=22 neg=7)
+2026-12-23 23:12:33,589 | INFO | CXCR6+ vs CXCR6- paired TCR tests:
+                      metric  n_patients  cxcr6_pos_mean  cxcr6_neg_mean  delta_pos_minus_neg  n_patients_lower_in_cxcr6_pos  n_patients_higher_in_cxcr6_pos  wilcoxon_stat     p  min_attainable_p_at_this_n
+pct_cells_in_expanded_clones           4        6.886062       19.779879           -12.893817                              4                               0            0.0 0.125                       0.125
+  clonality_1_minus_evenness           4        0.007138        0.034264            -0.027126                              4                               0            0.0 0.125                       0.125
+                       chao1           4    16380.693109    11569.652098          4811.041011                              1                               3            4.0 0.875                       0.125
+                     shannon           4        6.020357        5.266396             0.753961                              1                               3            1.0 0.250                       0.125
+             inverse_simpson           4      397.047363      134.841120           262.206243                              1                               3            1.0 0.250                       0.125
+2026-12-23 23:12:33,603 | INFO | wrote 10_tcr_* tables

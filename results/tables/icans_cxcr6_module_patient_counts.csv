@@ -1,0 +1,6 @@
+patient_id,n_positive,contrast
+ICANS1,16,CXCR6module_high_vs_low
+ICANS2,952,CXCR6module_high_vs_low
+ICANS3,292,CXCR6module_high_vs_low
+ICANS4,236,CXCR6module_high_vs_low
+ICANS5,615,CXCR6module_high_vs_low

@@ -1,0 +1,18 @@
+{
+  "scoring_method": "decoupler AUCell",
+  "core_direction_matches_expected": true,
+  "activation_direction_matches_expected": true,
+  "core_patient_pvalue": 0.5868329544228862,
+  "activation_patient_pvalue": 0.6115961630413128,
+  "core_null_p": 0.15,
+  "activation_null_p": 0.49,
+  "expected_core": true,
+  "expected_activation": false,
+  "core_delta_cd8_tem": 0.0029628547970779184,
+  "activation_delta_cd8_tem": -0.0035628725400218067,
+  "mean_score_core_delta_cd8_tem": 0.02019357681274414,
+  "mean_score_core_pvalue": 0.2890826463699341,
+  "module_core_delta_cd8_tem": -0.006783775051854013,
+  "module_core_pvalue": 0.34957480612329817,
+  "note": "Primary scores are decoupler AUCell. The 100-set null uses the same rank-based AUCell definition after ranking CD8 TEM cells once. Mean scores are a sensitivity check. Count-threshold and module-score signatures disagreed and are both reported."
+}

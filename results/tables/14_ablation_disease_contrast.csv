@@ -1,0 +1,5 @@
+comparison,mode,disease_strong_pairs,control_strong_pairs,difference,disease_mean_neg_log10_magnitude,control_mean_neg_log10_magnitude
+ICANS vs IIH,full,333,209,124,0.828389753390946,0.812122618710673
+ICANS vs IIH,no_CXCL16_CXCR6,332,209,123,0.8289710791269058,0.8118454228694327
+MCI_AD vs Healthy,full,380,372,8,0.8022522475395097,0.7420239515895376
+MCI_AD vs Healthy,no_CXCL16_CXCR6,380,372,8,0.8026118662490145,0.7424280296746929

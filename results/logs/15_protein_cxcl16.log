@@ -1,0 +1,52 @@
+2026-12-23 22:53:33,746 | INFO | Olink: parsed 18 CXCL16 correlations
+2026-12-23 22:53:33,776 | INFO | Somalogic: parsed 3 CXCL16 correlations
+2026-12-23 22:53:33,797 | INFO | AD CXCL16 protein correlations:
+ platform  group  marker  partial_r  p_value direction  significant_p05                                          adjusted_for
+    Olink     AD    Ab40  -0.013183 0.956009  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD    Ab42  -0.289275 0.216073  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD    GFAP  -0.198668 0.401087  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD     NFL  -0.063452 0.790423  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD   UCHL1  -0.509675 0.021699  negative             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD pTau181  -0.010263 0.965748  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC    Ab40   0.324435 0.004246  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC    Ab42   0.209533 0.069276  positive            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC    GFAP   0.294517 0.009808  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC     NFL   0.346096 0.002195  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC   UCHL1   0.275943 0.015831  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC pTau181   0.201774 0.080482  positive            False age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD    Ab40   0.279103 0.167346  positive            False age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD    Ab42  -0.119860 0.559746  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD    GFAP   0.601359 0.001157  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD     NFL   0.646628 0.000358  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD   UCHL1   0.534182 0.004939  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD pTau181   0.459910 0.018081  positive             True age and gender (partial correlation, Piehl et al. S6)
+Somalogic     AD    NEFL   0.642809      NaN  positive            False age and gender (partial correlation, Piehl et al. S6)
+Somalogic    MCI    NEFL   0.488325      NaN  positive            False age and gender (partial correlation, Piehl et al. S6)
+2026-12-23 22:53:33,800 | INFO | PROTEIN VERDICT: CSF CXCL16 protein is positively correlated with neurodegeneration markers in 6 of 11 CXCL16-vs-marker tests across both platforms and all groups (age- and gender-adjusted partial correlations, Piehl et al. S6); 8 of 11 are positive in direction. On the ICANS side Lu et al. report CSF CXCL16 rising with ICANS grade by ELISA. The two cannot be pooled: different assays, units and cohorts. What replicates is the direction, not an effect size.
+2026-12-23 22:53:36,070 | INFO | wrote 15_protein_cxcl16_* and figure_protein_cxcl16
+2026-12-23 22:54:01,068 | INFO | Olink: parsed 18 CXCL16 correlations
+2026-12-23 22:54:01,087 | INFO | Somalogic: parsed 3 CXCL16 correlations
+2026-12-23 22:54:01,100 | INFO | AD CXCL16 protein correlations:
+ platform  group  marker  partial_r  p_value direction  significant_p05                                          adjusted_for
+    Olink     AD    Ab40  -0.013183 0.956009  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD    Ab42  -0.289275 0.216073  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD    GFAP  -0.198668 0.401087  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD     NFL  -0.063452 0.790423  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD   UCHL1  -0.509675 0.021699  negative             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     AD pTau181  -0.010263 0.965748  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC    Ab40   0.324435 0.004246  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC    Ab42   0.209533 0.069276  positive            False age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC    GFAP   0.294517 0.009808  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC     NFL   0.346096 0.002195  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC   UCHL1   0.275943 0.015831  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink     HC pTau181   0.201774 0.080482  positive            False age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD    Ab40   0.279103 0.167346  positive            False age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD    Ab42  -0.119860 0.559746  negative            False age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD    GFAP   0.601359 0.001157  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD     NFL   0.646628 0.000358  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD   UCHL1   0.534182 0.004939  positive             True age and gender (partial correlation, Piehl et al. S6)
+    Olink MCI-AD pTau181   0.459910 0.018081  positive             True age and gender (partial correlation, Piehl et al. S6)
+Somalogic     AD    NEFL   0.642809      NaN  positive            False age and gender (partial correlation, Piehl et al. S6)
+Somalogic    MCI    NEFL   0.488325      NaN  positive            False age and gender (partial correlation, Piehl et al. S6)
+2026-12-23 22:54:01,102 | INFO | PROTEIN VERDICT: CSF CXCL16 protein is positively correlated with neurodegeneration markers in 6 of 11 CXCL16-vs-marker tests across both platforms and all groups (age- and gender-adjusted partial correlations, Piehl et al. S6); 8 of 11 are positive in direction. On the ICANS side Lu et al. report CSF CXCL16 rising with ICANS grade by ELISA. The two cannot be pooled: different assays, units and cohorts. What replicates is the direction, not an effect size.
+2026-12-23 22:54:02,327 | INFO | wrote 15_protein_cxcl16_* and figure_protein_cxcl16

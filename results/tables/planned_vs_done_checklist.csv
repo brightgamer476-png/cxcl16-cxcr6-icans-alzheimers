@@ -1,0 +1,28 @@
+planned_outcome,what_was_done,status
+"Reproducible pipeline, pinned environment, frozen config","config/config.yaml, requirements.lock.txt, 23 pipeline steps, one-command run. Verified by a full rebuild from the raw deposits (3h23m, all objects deleted first): 21 of 24 checked numbers reproduced exactly, 3 moved within near-tie/resampling noise, no conclusion changed. See REPORT.md section 4.1",Done
+Shared annotation: CellTypist Immune_All_Low collapsed to the frozen label set,Done on both datasets,Done
+Sanity gate: CXCL16 myeloid and CXCR6 T-cell plus published-finding checks,Passed; also confirmed in tissue by Visium HD,Done
+"Differential abundance (propeller, Step 1.1)",propeller reimplemented with limma empirical Bayes; AD carries age and sex; replaces the Mann-Whitney substitution,Done
+Pseudobulk DE: patient as replicate; AD model includes age and sex,"PyDESeq2. ICANS ~ condition. AD ~ condition + sex + age, age centered and scaled",Done
+ICANS CXCR6+ vs CXCR6- signature: paired DE and frozen exclusions,"Count-threshold paired DE. Core 7 genes, activation ICOS",Done thin
+Continuous CXCR6 module-score sensitivity and report both if they disagree,Module contrast run; disagrees with the count list; both reported,Done
+GSEA Hallmark + KEGG + Su TRM with NES and FDR,NES and FDR saved for all three,Done
+TCR analysis (Step 1.6),"Clonotypes by paired CDR3 aa, size classes, diversity, CXCR6+ vs CXCR6- paired by patient. CXCR6+ less expanded in 4/4 patients",Done (new)
+Communication on all 4 conditions with sender/receiver expression check,LIANA+ rank aggregate and CellChat scorer; dot plots. R CellChat not run,Done substitution
+CXCL16-CXCR6 ablation (Step 2.3),Resource rebuilt without the pair; disease contrast retained 99% (ICANS) and 100% (AD),Done (new)
+NicheNet ligand activity (Step 2.4),"NicheNet published prior (Zenodo 3260758) + predict_ligand_activities in Python; 3 gene sets; IL18 ranks 3, CXCL16 ranks 2 on the CXCR6 contrast",Done (new)
+Communication robustness (Step 2.5.1),24 runs: 2 downsample sizes x 3 seeds x 4 conditions; top-50 sets 90-97% stable; pair detected 24/24,Done (new)
+Spatial check (Step 2.5.4),Visium HD GSM8968967 at 5 bin scales. CXCL16 vs myeloid rho 0.247. Adjacency not testable (~14 CXCR6 UMIs). Not choroid-enriched,Done (new)
+AD signature transfer with AUCell patient-level test and 100-set null,"decoupler AUCell, patient Mann-Whitney, 100 expression-matched nulls",Done
+Tier A concordance against Piehl supplementary tables 1-6,Spearman and GSEA against S1-S6; median rho 0.70 vs S4,Done
+Shared / ICANS-only / AD-only table for genes pathways and L-R pairs with effect sizes CIs FDRs,"Deliverable written; 0 shared genes, 5 shared pathways, CXCL16-CXCR6 shared",Done
+Stability: leave-one-out and bootstrap (Section 11.5),"LOPO on 4 cell types (79-87% of top-100 retained, rho 0.96-0.99) and 48 bootstraps on the signature (direction 98-100% stable, FDR 35-58%)",Done (new)
+Protein-level link (Step 3.5),Piehl S6 partial correlations recomputed; CXCL16 vs NFL r=0.65 in MCI-AD. ICANS ELISA quoted,Done (new)
+Decision 3: signature must be CAR-independent,"CAR features found (msgv_fmc63_28z, pELPs_19_BBz; 1948 cells). Count core is CAR-linked (d=0.50, 5/5); module core is CAR-independent",Done (new)
+Harmony merged embedding for visualisation,harmonypy 0.0.10 (pure Python); cross-dataset neighbours 0.088 -> 0.326; visualisation only,Done (new)
+Publication-quality figures,15 figures as PDF and PNG with n and test names; synthesis figure added,Done
+Report and PDF,REPORT.md rewritten; PDF now renders REPORT.md so the two cannot drift,Done
+AD reproduction: CXCR6 up in CD8 TEM and Tregs/monocytes among most dysregulated types,"CXCR6 direction recovered (log2FC 0.33, p 0.088). FDR recovery failed after debugging. Tier A concordance is the check that does not depend on it",Partial
+Non-classical monocyte comparison,"Marker rescue attempted: 59 cells in ICANS, 0 in AD. CD14 is detected in 80-100% of every AD myeloid subcluster, so the CD14-low/CD16-high population is not separable in this deposit","Attempted, not recoverable"
+scCODA abundance,"Superseded by propeller, which is the method the guide names",Superseded
+R CellChat and nichenetr as R packages,No R toolchain or C++ compiler on this machine. LIANA+ (incl. CellChat scorer) and a Python reimplementation against NicheNet's own prior were used instead,Substitution

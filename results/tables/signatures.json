@@ -1,0 +1,18 @@
+{
+  "core": [
+    "ADAM19",
+    "CCR2",
+    "CD40LG",
+    "CKLF",
+    "GPRIN3",
+    "SNX9",
+    "GZMA"
+  ],
+  "activation": [
+    "ICOS"
+  ],
+  "n_core": 7,
+  "n_activation": 1,
+  "excluded_n": 1478,
+  "definition": "CXCR6 count threshold > 0"
+}

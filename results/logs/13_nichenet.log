@@ -1,0 +1,20 @@
+2026-12-23 22:51:23,280 | INFO | prior: ligand-target (25345, 688), lr_network 12651 interactions, 688 ligands
+2026-12-23 22:51:24,306 | INFO | ICANS onset cells: 4716
+2026-12-23 22:51:24,454 | INFO | receiver = CXCR6+ T cells at onset: 2500 cells
+2026-12-23 22:51:24,579 | INFO | background (expressed in >=10% of receiver cells, in prior): 5792 genes
+2026-12-23 22:51:24,838 | INFO | ligands expressed in senders: 110 of 688 in the prior
+2026-12-23 22:51:25,069 | INFO | ligands whose receptor is expressed on the receiver: 84
+2026-12-23 22:51:25,148 | INFO | gene set signature_core_plus_activation: 8 genes (8 in prior+background)
+2026-12-23 22:51:25,148 | INFO | gene set cxcr6_pos_vs_neg_up: 15 genes (12 in prior+background)
+2026-12-23 22:51:25,149 | INFO | gene set icans_tcell_up_vs_IIH: 1048 genes (999 in prior+background)
+2026-12-23 22:51:25,938 | INFO | signature_core_plus_activation top ligands: ['CCL2', 'HMGB2', 'CD28', 'CD86', 'IL10', 'IL18', 'SPP1', 'TGFB1', 'GZMB', 'ICAM3']
+2026-12-23 22:51:26,800 | INFO | cxcr6_pos_vs_neg_up top ligands: ['CCL2', 'CXCL16', 'CD28', 'HMGB2', 'APP', 'IL10', 'CD86', 'IL18', 'SELL', 'APOE']
+2026-12-23 22:51:27,538 | INFO | icans_tcell_up_vs_IIH top ligands: ['IL18', 'PECAM1', 'CD28', 'CALM1', 'ITGB7', 'ITGAM', 'CD226', 'PTPRC', 'GZMB', 'CCL3']
+2026-12-23 22:51:27,569 | INFO | guide-named candidate ligands:
+ligand  pearson     aupr    auroc  rank_pearson  rank_aupr  receptor_expressed_on_receiver  expressed_in_myeloid_sender
+  IL18 0.136586 0.244641 0.613880             3          5                            True                         True
+CD40LG 0.126117 0.242693 0.612230            15          8                           False                        False
+CXCL16 0.122941 0.234983 0.594940            25         35                            True                         True
+  CCL5 0.114487 0.239707 0.603577            39         17                            True                         True
+  IL16 0.078905 0.209434 0.566489            91        100                            True                         True
+2026-12-23 22:51:28,971 | INFO | wrote 13_nichenet_* tables and figure_nichenet

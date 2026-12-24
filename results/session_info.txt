@@ -1,0 +1,36 @@
+<string>:15: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('scanpy')` instead
+<string>:15: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('anndata')` instead.
+C:\Users\GHANASHYAM D RAJ\Desktop\bioinfo EL\.venv\Lib\site-packages\celltypist\classifier.py:11: FutureWarning: `__version__` is deprecated, use `importlib.metadata.version('scanpy')` instead
+CXCL16-CXCR6 cross-disease CSF pilot - environment record
+recorded: 2026-12-23T23:28:42
+python  : 3.12.10
+platform: win32
+
+Key packages (full pin list in requirements.lock.txt):
+  scanpy         1.12.6
+  anndata        0.13.5
+  numpy          2.5.5
+  pandas         3.1.2
+  scipy          1.18.1
+  liana          2.1.2
+  decoupler      2.3.1
+  pydeseq2       0.7.0
+  celltypist     1.7.1
+  gseapy         1.3.2
+  harmonypy      0.0.10
+  rdata          1.1.0
+  sklearn        1.10.0
+  statsmodels    0.15.0
+  matplotlib     3.11.2
+  seaborn        0.13.2
+  reportlab      5.1.3
+  pyarrow        27.0.0
+  openpyxl       3.1.5
+
+Not available on this machine, and substituted:
+  R / Rscript        absent  -> CellChat and nichenetr could not be run
+  C++ compiler/CMake absent  -> harmonypy pinned to 0.0.10 (pure Python)
+  CellChat           -> LIANA+ rank_aggregate and LIANA CellChat scorer
+  nichenetr          -> NicheNet published prior (Zenodo 3260758) + Python reimplementation
+
+Seed: 42 (set for clustering, UMAP, downsampling, permutation and bootstrap).

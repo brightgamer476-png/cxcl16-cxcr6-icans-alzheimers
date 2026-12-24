@@ -1,0 +1,36 @@
+2026-12-22 01:22:52,601 | INFO | loaded GSM8314112_IIH_pool1.h5 cells=3717 genes=60671
+2026-12-22 01:22:53,506 | INFO | loaded GSM8314113_IIH_pool2.h5 cells=5634 genes=60671
+2026-12-22 01:22:53,668 | INFO | loaded GSM8314114_ICANS1-1.h5 cells=52 genes=60671
+2026-12-22 01:22:53,845 | INFO | loaded GSM8314115_ICANS1-2.h5 cells=156 genes=60671
+2026-12-22 01:22:54,026 | INFO | loaded GSM8314116_ICANS1-3.h5 cells=637 genes=60671
+2026-12-22 01:22:54,530 | INFO | loaded GSM8314117_ICANS2.h5 cells=3255 genes=60671
+2026-12-22 01:22:54,764 | INFO | loaded GSM8314118_ICANS3.h5 cells=980 genes=60671
+2026-12-22 01:22:54,968 | INFO | loaded GSM8314119_ICANS4.h5 cells=630 genes=60671
+2026-12-22 01:22:55,758 | INFO | loaded GSM8314120_ICANS5.h5 cells=22589 genes=60671
+2026-12-22 01:22:57,404 | INFO | author metadata matched 8661 / 37650 cells
+2026-12-22 01:22:58,504 | INFO | light QC kept 8661 / 8661 cells
+2026-12-22 01:22:58,611 | INFO | ICANS CAR feature: SCARA3
+2026-12-22 01:22:58,856 | INFO | streaming AD counts from C:\Users\GHANASHYAM D RAJ\Desktop\grok code\bioinfo EL\data\raw\ad\GSE200164_counts.csv.gz
+2026-12-22 01:22:58,867 | INFO | AD header fields=70397 first=['""', '"chromosome"', '"start"', '"end"', '"width"', '"strand"', '"A1_AAACCTGGTTGGTGGA-1"', '"A1_AAACGGGAGAGACGAA-1"']
+2026-12-22 01:22:59,959 | INFO | AD preview columns: ['Unnamed: 0', 'chromosome', 'start', 'end', 'width', 'strand', 'A1_AAACCTGGTTGGTGGA-1', 'A1_AAACGGGAGAGACGAA-1', 'A1_AAAGCAAAGACTTGAA-1', 'A1_AAAGCAAAGGCAGTCA-1', 'A1_AACACGTAGCCAGAAC-1', 'A1_AACACGTGTCTAGTGT-1']
+2026-12-22 01:23:00,025 | INFO | AD layout genes-as-rows, n_cells_header=70391
+2026-12-22 01:23:31,390 | INFO | AD chunk 0 genes_so_far=400
+2026-12-22 01:33:42,615 | INFO | AD chunk 20 genes_so_far=8400
+2026-12-22 01:44:08,797 | INFO | AD chunk 40 genes_so_far=16400
+2026-12-22 01:48:37,019 | INFO | AD sample IDs matched 70391 / 70391 cells
+2026-12-22 01:48:40,616 | INFO | light QC kept 70391 / 70391 cells
+2026-12-22 01:48:42,583 | INFO | wrote processed QC objects
+2026-12-22 01:49:35,051 | INFO | loaded GSM8314112_IIH_pool1.h5 cells=3717 genes=60671
+2026-12-22 01:49:35,915 | INFO | loaded GSM8314113_IIH_pool2.h5 cells=5634 genes=60671
+2026-12-22 01:49:36,078 | INFO | loaded GSM8314114_ICANS1-1.h5 cells=52 genes=60671
+2026-12-22 01:49:36,265 | INFO | loaded GSM8314115_ICANS1-2.h5 cells=156 genes=60671
+2026-12-22 01:49:36,457 | INFO | loaded GSM8314116_ICANS1-3.h5 cells=637 genes=60671
+2026-12-22 01:49:36,964 | INFO | loaded GSM8314117_ICANS2.h5 cells=3255 genes=60671
+2026-12-22 01:49:37,215 | INFO | loaded GSM8314118_ICANS3.h5 cells=980 genes=60671
+2026-12-22 01:49:37,409 | INFO | loaded GSM8314119_ICANS4.h5 cells=630 genes=60671
+2026-12-22 01:49:38,138 | INFO | loaded GSM8314120_ICANS5.h5 cells=22589 genes=60671
+2026-12-22 01:49:39,691 | INFO | author metadata matched 8661 / 37650 cells
+2026-12-22 01:49:40,737 | INFO | light QC kept 8661 / 8661 cells
+2026-12-22 01:49:40,841 | INFO | ICANS CAR feature: None
+2026-12-22 01:49:41,064 | INFO | reusing existing AD QC object C:\Users\GHANASHYAM D RAJ\Desktop\grok code\bioinfo EL\data\processed\ad_qc.h5ad
+2026-12-22 01:49:42,174 | INFO | wrote processed QC objects

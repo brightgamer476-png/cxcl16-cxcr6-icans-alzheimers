@@ -1,0 +1,107 @@
+# Frozen analysis contract. Change these only before looking at results.
+project:
+  name: cxcl16-cxcr6-crossdisease
+  seed: 42
+
+paths:
+  raw_icans: data/raw/icans
+  raw_ad: data/raw/ad
+  raw_papers: data/raw/papers
+  processed: data/processed
+  results: results
+  tables: results/tables
+  figures: results/figures
+  logs: results/logs
+
+accessions:
+  icans: GSE269379
+  ad: GSE200164
+
+# Shared labels used for every cross-disease comparison.
+shared_labels:
+  - CD4 T
+  - CD8 T
+  - CD4 TEM
+  - CD8 TEM
+  - Treg
+  - NK
+  - classical monocyte
+  - non-classical monocyte
+  - dendritic cell
+  - B/plasma
+
+celltypist:
+  model: Immune_All_Low.pkl
+  majority_voting: true
+
+thresholds:
+  fdr: 0.05
+  log2fc: 0.25
+  min_cells_per_group: 10
+  min_cxcr6_cells_per_patient: 10
+  min_pct_expressed: 0.10
+  min_cells_communication: 10
+  cxcr6_count_threshold: 0
+  n_null_gene_sets: 100
+  communication_downsample_per_label: 400
+
+qc:
+  # Authors already QC'd both deposits. Keep a light check only.
+  min_genes: 200
+  max_pct_mt: 15
+  keep_raw_counts_layer: true
+
+de:
+  design_icans: "~ condition"
+  design_ad: "~ condition + sex + age"
+  # Per-patient age/sex are not in the public ICANS deposit.
+  icans_covariates_available: false
+  ad_covariates_available: true
+  reference_cell_type_abundance: CD4 T
+
+signature:
+  exclude_genes:
+    - CXCR6
+  exclude_prefixes:
+    - MT-
+    - RPS
+    - RPL
+    - CAR
+  # Correction (23 Dec 2026): GSE269379 DOES carry CAR construct features, under
+  # vendor names that the original candidate list missed, so an earlier run
+  # recorded "no CAR transcript". msgv_fmc63_28z is an MSGV/FMC63/CD28-zeta CAR
+  # and pELPs_19_BBz a CD19/4-1BB-zeta CAR. Detection only; no threshold changed.
+  car_feature_candidates:
+    - CAR_transcript
+    - CAR
+    - CAR19
+    - FMC63
+    - msgv_fmc63_28z
+    - pELPs_19_BBz
+  car_feature_patterns:
+    - fmc63
+    - bbz
+    - 28z
+    - scfv
+  cell_cycle: scanpy_default
+
+expected_result:
+  core_signature_transfers_to_ad_cd8_tem: true
+  activation_signature_transfers: false
+
+colors:
+  condition:
+    ICANS: "#D55E00"
+    IIH: "#0072B2"
+    MCI/AD: "#D55E00"
+    Healthy: "#0072B2"
+  cxcr6:
+    positive: "#E69F00"
+    negative: "#56B4E9"
+  shared: "#009E73"
+  icans_only: "#CC79A7"
+  ad_only: "#F0E442"
+
+figures:
+  dpi: 200
+  formats: [pdf, png]

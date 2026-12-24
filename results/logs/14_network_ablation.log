@@ -1,0 +1,43 @@
+2026-12-23 22:51:53,888 | INFO | resource: 4620 interactions, 4619 after dropping CXCL16-CXCR6
+2026-12-23 22:52:04,044 | INFO | ICANS full: {'condition_tag': 'ICANS', 'condition': 'ICANS', 'mode': 'full', 'n_pairs': 1351, 'n_strong_pairs_mag_lt_0.05': 333, 'median_magnitude_rank': 0.4296237988663474, 'mean_neg_log10_magnitude': 0.828389753390946, 'n_specific_pairs_lt_0.05': 386}
+2026-12-23 22:52:09,778 | INFO | ICANS no_CXCL16_CXCR6: {'condition_tag': 'ICANS', 'condition': 'ICANS', 'mode': 'no_CXCL16_CXCR6', 'n_pairs': 1343, 'n_strong_pairs_mag_lt_0.05': 332, 'median_magnitude_rank': 0.43370874731132897, 'mean_neg_log10_magnitude': 0.8289710791269058, 'n_specific_pairs_lt_0.05': 382}
+2026-12-23 22:52:15,168 | INFO | IIH full: {'condition_tag': 'IIH', 'condition': 'IIH', 'mode': 'full', 'n_pairs': 917, 'n_strong_pairs_mag_lt_0.05': 209, 'median_magnitude_rank': 0.31290249335733394, 'mean_neg_log10_magnitude': 0.812122618710673, 'n_specific_pairs_lt_0.05': 261}
+2026-12-23 22:52:20,299 | INFO | IIH no_CXCL16_CXCR6: {'condition_tag': 'IIH', 'condition': 'IIH', 'mode': 'no_CXCL16_CXCR6', 'n_pairs': 915, 'n_strong_pairs_mag_lt_0.05': 209, 'median_magnitude_rank': 0.3130441998005335, 'mean_neg_log10_magnitude': 0.8118454228694327, 'n_specific_pairs_lt_0.05': 259}
+2026-12-23 22:52:37,076 | INFO | MCI_AD full: {'condition_tag': 'MCI_AD', 'condition': 'MCI/AD', 'mode': 'full', 'n_pairs': 1578, 'n_strong_pairs_mag_lt_0.05': 380, 'median_magnitude_rank': 0.3896119463777765, 'mean_neg_log10_magnitude': 0.8022522475395097, 'n_specific_pairs_lt_0.05': 545}
+2026-12-23 22:52:45,432 | INFO | MCI_AD no_CXCL16_CXCR6: {'condition_tag': 'MCI_AD', 'condition': 'MCI/AD', 'mode': 'no_CXCL16_CXCR6', 'n_pairs': 1574, 'n_strong_pairs_mag_lt_0.05': 380, 'median_magnitude_rank': 0.38950252704674726, 'mean_neg_log10_magnitude': 0.8026118662490145, 'n_specific_pairs_lt_0.05': 543}
+2026-12-23 22:53:09,207 | INFO | Healthy full: {'condition_tag': 'Healthy', 'condition': 'Healthy', 'mode': 'full', 'n_pairs': 1666, 'n_strong_pairs_mag_lt_0.05': 372, 'median_magnitude_rank': 0.4018500836822585, 'mean_neg_log10_magnitude': 0.7420239515895376, 'n_specific_pairs_lt_0.05': 578}
+2026-12-23 22:53:28,301 | INFO | Healthy no_CXCL16_CXCR6: {'condition_tag': 'Healthy', 'condition': 'Healthy', 'mode': 'no_CXCL16_CXCR6', 'n_pairs': 1662, 'n_strong_pairs_mag_lt_0.05': 372, 'median_magnitude_rank': 0.40272754597596616, 'mean_neg_log10_magnitude': 0.7424280296746929, 'n_specific_pairs_lt_0.05': 575}
+2026-12-23 22:53:28,491 | INFO | disease contrast with/without the pair:
+       comparison            mode  disease_strong_pairs  control_strong_pairs  difference  disease_mean_neg_log10_magnitude  control_mean_neg_log10_magnitude
+     ICANS vs IIH            full                   333                   209         124                          0.828390                          0.812123
+     ICANS vs IIH no_CXCL16_CXCR6                   332                   209         123                          0.828971                          0.811845
+MCI_AD vs Healthy            full                   380                   372           8                          0.802252                          0.742024
+MCI_AD vs Healthy no_CXCL16_CXCR6                   380                   372           8                          0.802612                          0.742428
+2026-12-23 22:53:28,494 | INFO | ABLATION VERDICT: ICANS vs IIH: 124 more strong myeloid->T pairs in disease with the full resource, 123 after dropping CXCL16-CXCR6 (99% retained); MCI_AD vs Healthy: 8 more strong myeloid->T pairs in disease with the full resource, 8 after dropping CXCL16-CXCR6 (100% retained). The disease difference does not rest on CXCL16-CXCR6 alone.
+2026-12-23 22:57:26,860 | INFO | robustness:
+condition_tag  n_per_label  seed  jaccard_top50_vs_reference
+      Healthy          200    42                    0.886792
+      Healthy          200     7                    0.818182
+      Healthy          200  2024                    0.886792
+      Healthy          400    42                    1.000000
+      Healthy          400     7                    0.960784
+      Healthy          400  2024                    0.960784
+        ICANS          200    42                    0.886792
+        ICANS          200     7                    0.818182
+        ICANS          200  2024                    0.886792
+        ICANS          400    42                    1.000000
+        ICANS          400     7                    0.923077
+        ICANS          400  2024                    0.886792
+          IIH          200    42                    0.960784
+          IIH          200     7                    1.000000
+          IIH          200  2024                    0.923077
+          IIH          400    42                    1.000000
+          IIH          400     7                    0.960784
+          IIH          400  2024                    1.000000
+       MCI_AD          200    42                    0.923077
+       MCI_AD          200     7                    0.886792
+       MCI_AD          200  2024                    0.886792
+       MCI_AD          400    42                    1.000000
+       MCI_AD          400     7                    0.923077
+       MCI_AD          400  2024                    0.886792
+2026-12-23 22:57:26,878 | INFO | wrote 14_* tables
